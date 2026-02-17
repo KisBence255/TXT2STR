@@ -1,0 +1,6056 @@
+﻿1
+00:38:38,380
+What I want you to just notice, and we'll do this a bit at a time,
+
+2
+00:02:44,020
+but we're going to tell it to find all the colliders on a certain layer,
+
+3
+00:21:16,210
+and it's going to make sure that I drag it on to the right object.
+
+4
+00:52:27,520
+So for a change in X, a change in Y and a change in Z,
+
+5
+01:01:16,610
+you can see it says Tank (Audio Source) where I'm holding my mouse button down.
+
+6
+00:02:22,020
+and at the top of the inspector you'll see a drop down for Layers.
+
+7
+00:02:53,020
+So it's just going to find the tanks because they're on the Players layer.
+
+8
+00:08:28,080
+Sometimes it's just not going to do that, but there's a number of different
+
+9
+00:08:38,080
+But we're not going to use there, we're just going to give you settings
+
+10
+00:11:52,110
+And of course the other way to do that is if you want to
+
+11
+00:12:57,130
+or you can go to Audio - Audio Source to add a second one.
+
+12
+00:17:40,170
+So one unit moves, it's just going to create a whole bunch of them
+
+13
+00:19:23,190
+So I'll show you that in just a moment, but for those of you
+
+14
+00:19:46,190
+But for those of you who are I'm just going to quickly show you
+
+15
+00:39:00,390
+and I can select the one I want, hit return to finish it off.
+
+16
+00:40:29,400
+I'm just going to put my cursor at the end there and hit return
+
+17
+00:44:20,440
+So what we're going to do before we go in to that if statement
+
+18
+00:47:18,470
+I'm just going to try and fit that on the screen for you all.
+
+19
+00:48:39,480
+So again a function that's usually denoted by a capital letter at the start,
+
+20
+00:56:10,560
+and then I'm going to give it an X, Y and a Z value.
+
+21
+01:00:17,600
+So I'm just going to show you that script as a component once more.
+
+22
+00:06:38,060
+is there to say 'hey this object is governed by the physics system'.
+
+23
+00:10:07,100
+different section so I can go to Audio and choose Audio Source Here,
+
+24
+00:10:54,100
+So if I click on that it's going to pop-up a new window
+
+25
+00:13:54,130
+and that manager is going to be in charge of creating the tank,
+
+26
+00:14:00,140
+telling it which keys on the keyboard to use and things like that.
+
+27
+00:14:51,140
+And the other thing that will tell you that you've done it correctly
+
+28
+00:16:36,160
+this particle one works, we're not going to dwell on it too much.
+
+29
+00:17:11,170
+The reason for that and the way that you can achieve that effect
+
+30
+00:26:43,260
+this belongs to the class, so you can use it in any function.
+
+31
+00:27:22,270
+If they're not things that we need to assign or drag and drop
+
+32
+00:27:49,270
+Let's go from top to bottom and explain what these variables are doing.
+
+33
+00:28:58,290
+there's going to be two tanks, a red one and a blue one.
+
+34
+00:30:01,300
+So I mentioned earlier about how we were going to vary the pitch
+
+35
+00:30:37,300
+A lot of you who are familiar with Unity, you'll be used to
+
+36
+00:33:24,330
+and get a component reference to that stored if you really wanted to.
+
+37
+00:35:40,350
+whilst it's invisible, and you'll see that as we go through the day.
+
+38
+00:36:25,360
+So if you were going to make, and as you'll see if you
+
+39
+00:40:22,400
+So you'll notice that we've got an empty stub of a function there
+
+40
+00:42:42,420
+So part one here is comparing, less than, and then this just means
+
+41
+00:44:16,440
+Also we'll want to deal with the case where the tank isn't moving.
+
+42
+00:46:44,460
+We're going to write this out first and then I'll explain it afterwards.
+
+43
+00:48:46,480
+That is all we need to do for when the tank is idling.
+
+44
+00:51:39,510
+Move and Turn in to those, and we'll write those in a moment.
+
+45
+01:03:50,630
+I'm just going to collapse that so we've only got the tank selected,
+
+46
+01:04:52,640
+you can hit it as many times as you like to make sure,
+
+47
+00:01:56,010
+you can zoom right in to the thing that you're looking at.
+
+48
+00:03:04,030
+only apply that to other tanks, so every tanks will be one
+
+49
+00:03:40,030
+because that's going to be the one with the collider on it.
+
+50
+00:04:53,040
+parts of Unity that are kind of bolted together behind the scenes,
+
+51
+00:05:20,050
+so because our tank is just driving around on the ground plane
+
+52
+00:06:03,060
+in order to steer it, so we can just lock those off.
+
+53
+00:06:44,060
+or any information until we have something called a collider on there.
+
+54
+00:07:41,070
+So all we need to do is put on a box collider
+
+55
+00:08:22,080
+so don't get confused if you add a collider and you're like
+
+56
+00:09:18,090
+X, Y, Z order, or if they're colors, R, G, B order.
+
+57
+00:09:55,090
+But it does mean that we have a couple of audio sources
+
+58
+00:10:19,100
+and that gets me straight to 'source' and I can hit return.
+
+59
+00:10:37,100
+So at the top of any audio source you see Audio Clip,
+
+60
+00:11:41,110
+it will choose it and close the window at the same time.
+
+61
+00:11:46,110
+to the right of the field that you want to fill in,
+
+62
+00:12:05,120
+this is going to allow the engine sounds to be played back,
+
+63
+00:13:30,130
+we don't want this particular audio source to play anything at all.
+
+64
+00:14:09,140
+We can't just leave it as a game object in the scene.
+
+65
+00:14:16,140
+and the level art has the light, it has the colliders to
+
+66
+00:14:31,140
+And then all you need to do is just grab the tank,
+
+67
+00:14:38,140
+or you can drag on to the name of the folder itself,
+
+68
+00:15:42,150
+creating all of your settings, setting them up the way you want
+
+69
+00:15:44,150
+and then you can just spawn as many as you need to.
+
+70
+00:18:28,180
+or you can do control-D or command-D if you're on a mac,
+
+71
+00:20:18,200
+controlling our tank, so I'm just going to quickly save my scene.
+
+72
+00:20:30,200
+of different areas, we've got the Camera, Managers, Shell, Tank and UI
+
+73
+00:21:56,210
+So if you use the Add Component button to add a script
+
+74
+00:22:09,220
+That's why we're getting you to do the drag and drop method
+
+75
+00:23:28,230
+difference for the kind of stuff that we're going to be doing.
+
+76
+00:24:05,240
+So a comment is there to basically disable part of the code.
+
+77
+00:24:50,240
+when you opened up the project, and we didn't want to scare
+
+78
+00:25:10,250
+start of the comment, but you also need to remove the end.
+
+79
+00:25:19,250
+for the programming coming back, so you'll see all these different colors
+
+80
+00:25:29,250
+So it uses those to create what we call a block comment.
+
+81
+00:26:14,260
+so the compiler, the thing that runs the code in the engine
+
+82
+00:26:20,260
+ignore it so you don't have to worry about those at all.
+
+83
+00:26:28,260
+a bunch of variables at the top and these are member variables.
+
+84
+00:26:51,260
+However if you see an m_ that's going to be useable anywhere.
+
+85
+00:27:04,270
+so you can see that we've got 7 different public variables there.
+
+86
+00:27:36,270
+if you want to change Speed, if you want to change TurnSpeed
+
+87
+00:27:52,270
+Just a quick note, this is C#, we'll be teaching with C#
+
+88
+00:28:44,280
+of the variable name, and I'll show you that in a moment.
+
+89
+00:29:01,290
+And the PlayerNumber is there to say 'okay, well, if we're player1
+
+90
+00:29:10,290
+and it also needs to say 'okay, well, bunch of inputs with
+
+91
+00:30:26,300
+you usually have to parse in a sting for the axis name.
+
+92
+00:31:48,310
+When we get to the start function you'll see it being setup
+
+93
+00:38:29,380
+As James said we're going to use that to get the Input.
+
+94
+00:39:50,390
+but we are going to use them quite a lot in FixedUpdate
+
+95
+00:39:54,390
+Okay, so the last thing that we want to do in Update
+
+96
+00:42:26,420
+which will just put them back where you intend them to be,
+
+97
+00:44:00,440
+we're saying if you've got a little bit of input at least
+
+98
+00:44:35,440
+I put in my brackets it's going to move them for me
+
+99
+00:45:25,450
+On this line we're going to put in a new if statement.
+
+100
+00:49:17,490
+and I'm going to put my cursor within the brackets of else
+
+101
+00:49:50,490
+it might be slightly different depending on how you've put your brackets
+
+102
+00:52:08,520
+we need to calculate how far the tank is going to move
+
+103
+00:52:22,520
+A vector, in our case it's 3 values, X, Y and Z.
+
+104
+00:53:43,530
+So it's basically just a way of smoothing that out per frame.
+
+105
+00:55:52,550
+you need to know, is that Unity is using this data type
+
+106
+00:56:23,560
+Then we want to feed in a value for Y and we've
+
+107
+00:56:28,560
+that's the amount, so we don't need to put in a number
+
+108
+00:57:38,570
+So what you need to do is multiply so you have the
+
+109
+00:59:08,590
+and it'll tell me a rough approximation of what I've done wrong.
+
+110
+01:01:08,610
+So what I want you to do, and just watch this first
+
+111
+01:03:45,630
+So we need to update our prefab and I'm going to show
+
+112
+01:05:06,650
+and then we're just going to save our scene, File - Save.
+
+113
+00:00:22,000
+so you can see this kind of green outlined cube here.
+
+114
+00:00:46,000
+it's going to drive around like that and play the audio.
+
+115
+00:01:02,010
+Okay, so the first thing that we're going to do is
+
+116
+00:01:06,010
+So in the project panel you've got all of these different
+
+117
+00:01:41,010
+So what I want you guys to do is first off,
+
+118
+00:03:12,030
+'Change Layer, do you want to set the layer for the
+
+119
+00:03:14,030
+child objects as well'? And we'll say 'no, this object only',
+
+120
+00:04:12,040
+if you know the name of the component that you want
+
+121
+00:04:14,040
+then you can start typing and it will auto-complete for you.
+
+122
+00:04:32,040
+equivalent because it won't do what you expect it to do.
+
+123
+00:04:35,040
+So the first one that we're going to add is rigidbody,
+
+124
+00:04:38,040
+so I'm navigating using up and down arrows on the keyboard.
+
+125
+00:04:43,040
+I can also press return to choose one that I want.
+
+126
+00:04:57,050
+and the physics engine's just another example of one of those.
+
+127
+00:05:27,050
+so we're going to freeze the position of the Y axis
+
+128
+00:07:34,070
+And that's exactly what we're going to do with the tank.
+
+129
+00:08:24,080
+'oh Unity, why don't you set it to the right size?'.
+
+130
+00:08:43,080
+I'm going to give you a value of (0, 0.85, 0).
+
+131
+00:09:27,090
+So the next thing that we need to do is allow
+
+132
+00:09:49,090
+So what we do is we have an audio source that's
+
+133
+00:10:05,100
+and as I pointed our earlier you can go to this
+
+134
+00:10:23,100
+This particular thing is going to be playing all the time
+
+135
+00:10:45,100
+So there's a few different ways that you can assign this,
+
+136
+00:11:04,110
+so if I show you here you can see for example
+
+137
+00:11:11,110
+and for the audio clip I can add an audio clip,
+
+138
+00:11:22,110
+So whenever you see 'none', nothing is assigned to it yet,
+
+139
+00:11:48,110
+and then you can double click on the name of the
+
+140
+00:12:34,120
+I'm sure some of you have played the game Worms before,
+
+141
+00:12:44,120
+These tanks are going to work just the same as that.
+
+142
+00:13:10,130
+So what I'm going to do is just collapse my rigidbody
+
+143
+00:13:45,130
+the end of the day, we want to spawn our tank
+
+144
+00:13:49,130
+tanks in the game because we want the tank to be
+
+145
+00:14:58,150
+Actually it may be blue before that because it's a model,
+
+146
+00:15:32,150
+So now we can make as many copies of that tank
+
+147
+00:15:36,150
+is if you click on the tank in the Prefabs folder
+
+148
+00:18:37,180
+You'll notice that it's added a 1 on the end because
+
+149
+00:19:05,190
+so these dust trails will get dragged around by the tank.
+
+150
+00:19:36,190
+And the position of the right one is (0.5, 0, -0.75).
+
+151
+00:20:03,200
+I'm going to jump back to the slide for those positions.
+
+152
+00:21:03,210
+There's a bunch of different ways that we can do this.
+
+153
+00:21:12,210
+I'm going to collapse my tank, I don't need to see
+
+154
+00:21:59,220
+and then try and find it you're going to see two
+
+155
+00:22:34,220
+then you can just go through and read all those comments.
+
+156
+00:23:02,230
+There's a few different ways you can open up a script.
+
+157
+00:23:05,230
+The main one that I tend to use, and this is
+
+158
+00:23:20,230
+So for people on mac that's probably going to be Monodevelop,
+
+159
+00:23:32,230
+You know, it's not going to matter whether you use either
+
+160
+00:24:14,240
+try it out but then you're not sure, you want to
+
+161
+00:24:20,240
+You can also use comments for actually what they sound like
+
+162
+00:25:34,250
+then you can do /*, write a whole bunch of stuff,
+
+163
+00:25:41,250
+So we've done that to disable that whole section of code.
+
+164
+00:25:45,250
+Once you've done that you should be good to start writing.
+
+165
+00:26:07,260
+When you do start writing those you can just move down
+
+166
+00:27:16,270
+And they're all our member variables, so we're going to need
+
+167
+00:27:55,270
+and generally that's what we recommend that people use with Unity.
+
+168
+00:28:24,280
+So we're writing this code, we're going to try and remember
+
+169
+00:28:56,280
+So in this particular game that we're going to make today
+
+170
+00:29:16,290
+So we're going to be using W, A, S and D
+
+171
+00:29:31,290
+and assign those controls and you'll see how that works briefly.
+
+172
+00:31:00,310
+a bit of Unity work before this is slightly different to
+
+173
+00:31:14,310
+and it's got Fire2, which is a return or enter key.
+
+174
+00:32:46,320
+you're going to end up with a very strange sounding tank.
+
+175
+00:34:45,340
+to be applied to it, so say your tank gets hit
+
+176
+00:34:47,340
+by a shell and it's kind of flung around the object
+
+177
+00:35:15,350
+so that when it hit the ball it didn't bounce off,
+
+178
+00:35:34,350
+so you can drive it again, but when it gets to
+
+179
+00:35:44,350
+So the other things that we want to do in OnEnable
+
+180
+00:36:48,360
+so our tank doesn't keep on getting higher and higher pitched.
+
+181
+00:37:24,370
+What we've done with that is to store it as a
+
+182
+00:37:59,380
+Right, so the first thing we want to do in Update
+
+183
+00:38:53,380
+But what I want to point out is when this autocomplete
+
+184
+00:39:47,390
+So we're not going to use them too much in Update
+
+185
+00:40:18,400
+And the next thing that we're going to do is actually
+
+186
+00:40:48,400
+or vary the pitch if the wrong one is being played.
+
+187
+00:40:54,400
+is being played then we need to do something about it.
+
+188
+00:40:58,410
+is being played then we need to do something about it.
+
+189
+00:41:01,410
+So the first thing we're going to do is create an
+
+190
+00:41:05,410
+to work out whether we're moving or whether we're not moving.
+
+191
+00:42:56,420
+for us to carry out the instructions in this if statement.
+
+192
+00:44:09,440
+then you are moving, so within this if statement we know
+
+193
+00:44:37,440
+I can just hit undo and move them where I want.
+
+194
+00:44:39,440
+I tend to layout code like this, but if you want
+
+195
+00:46:09,460
+if it's EngineDriving then we know we're playing the wrong one
+
+196
+00:46:51,460
+and then it's got two parameters and the first parameter is
+
+197
+00:47:22,470
+Don't forget the semi colon at the end of the line.
+
+198
+00:47:41,470
+and the original pitch plus the range that we gave it.
+
+199
+00:47:58,480
+You might ask 'why don't we just write 0.8 and 1.2?'
+
+200
+00:48:02,480
+Well we might want to change what the original pitch is,
+
+201
+00:48:23,480
+an audio source is playing we need to tell it to
+
+202
+00:48:54,480
+but switch round the clips, so all we're going to do
+
+203
+00:49:36,490
+If so set it to idling, and then this is the
+
+204
+00:50:12,500
+So we've got the same two lines that we did before.
+
+205
+00:50:59,510
+I'm just going to move in to the FixedUpdate function now.
+
+206
+00:51:25,510
+that are things to do with physics, so we want to
+
+207
+00:51:46,510
+is move and turn the tank, and we've got our own
+
+208
+00:51:55,510
+stub lines and I'm just going to move those up the
+
+209
+00:52:38,520
+so that's a vector representing the forward direction of the tank.
+
+210
+00:53:06,530
+so if it's receiving an input value of 1 then it
+
+211
+00:53:29,530
+But we don't want it to move that far per frame
+
+212
+00:54:46,540
+to itself and it's going to start moving around the world.
+
+213
+00:55:34,550
+a number of degrees that we want to move per frame,
+
+214
+00:56:16,560
+we don't want to turn it around X because it will
+
+215
+00:56:31,560
+And then finally we don't want to move it around Z,
+
+216
+00:56:33,560
+we don't want it to spin forward, that would also be
+
+217
+00:58:40,580
+And we'll do that in a moment, I'm going to deliberately
+
+218
+00:58:50,580
+When I am in Unity, what Unity is going to do,
+
+219
+00:59:14,590
+it takes four arguments, why have you put four things in?'
+
+220
+00:59:55,590
+that when we're driving it's going to play the right clip,
+
+221
+00:59:59,600
+And like I said we're setting up forward and backward movement
+
+222
+01:00:08,600
+fixed all of our errors thanks to the wonderful helpful team.
+
+223
+01:03:04,630
+sound horrible, so we vary both pitches at the same time.
+
+224
+01:03:57,630
+We just want to hit Apply because right now, before I
+
+225
+01:05:01,650
+so any future tanks that we drag out of the inspector
+
+226
+00:00:16,000
+and it's going to need a rigid body for physics,
+
+227
+00:02:05,020
+or if you wanted to extend the game, several tanks.
+
+228
+00:02:10,020
+Because we want to be able to tell the difference
+
+229
+00:02:20,020
+So what we're going to do is select our tank
+
+230
+00:02:37,020
+an overlapped sphere, which you don't need to know about,
+
+231
+00:03:48,030
+So then we're going to dive in and create those
+
+232
+00:03:52,030
+So there's a few ways to add components in Unity.
+
+233
+00:04:08,040
+you'll see that there are ways to search for components
+
+234
+00:04:23,040
+these components that we're going to reference throughout the day.
+
+235
+00:05:06,050
+and any where that we want to move it should
+
+236
+00:05:41,050
+you do that, so when I say expand I mean
+
+237
+00:06:00,060
+spin backwards, we only want it to rotate around Y
+
+238
+00:06:07,060
+where things are constrained to a certain axis you can
+
+239
+00:06:09,060
+just use the rigidbody to force it in to place.
+
+240
+00:06:50,060
+So I'm going to click that Add Component button again
+
+241
+00:06:59,070
+what you'll see when you look at the level art,
+
+242
+00:07:15,070
+and all of the interactions that you'll make with it,
+
+243
+00:07:25,070
+cubes or boxes, in a sense that colliders are called.
+
+244
+00:07:29,070
+So you can see that all of these different rocks
+
+245
+00:07:38,070
+shape for it's collision or what it's going to do.
+
+246
+00:07:54,070
+What you'll see when you first add that however is
+
+247
+00:08:08,080
+and it can say 'okay, I can tell how big
+
+248
+00:08:14,080
+has a parent node before it gets down to it's
+
+249
+00:08:33,080
+What we can do is use the Edit Collider button,
+
+250
+00:08:58,090
+So once you've put those in there, have a look
+
+251
+00:09:04,090
+And we'll just jump back in to the slides to
+
+252
+00:09:22,090
+And then we've changed the size to (1.5, 1.7, 1.6).
+
+253
+00:09:53,090
+and we're going to do that in code later on.
+
+254
+00:10:47,100
+the quickest way to do it is just to click
+
+255
+00:10:51,100
+it's this little target-looking thing over on the right here.
+
+256
+00:11:00,110
+So what you'll notice is that whenever there is a
+
+257
+00:11:18,110
+These are asset types that will be in the project
+
+258
+00:11:25,110
+but you can put in whatever is in those brackets.
+
+259
+00:11:37,110
+and you can either hit return or you can close
+
+260
+00:11:57,120
+as in the folder, you can drag and drop files
+
+261
+00:12:18,120
+The second audio source that we need is going to
+
+262
+00:12:22,120
+and it's also going to be able to fire shells,
+
+263
+00:12:36,120
+when you fire a bazooka you hold down the button,
+
+264
+00:12:40,120
+it fires or if you hold all the way to
+
+265
+00:12:51,120
+and it will still be on, hopefully, the same thing,
+
+266
+00:13:35,130
+tanks setup right now, so I'm going to quickly save
+
+267
+00:13:47,130
+when the game starts, we're not going to leave the
+
+268
+00:13:56,130
+giving it a color, assigning it as Player1 or Player2,
+
+269
+00:14:11,140
+As you saw, when we started the day, we dragged
+
+270
+00:14:23,140
+We're going to do the same thing with the tank,
+
+271
+00:14:26,140
+So if you select the Prefabs folder on the project.
+
+272
+00:15:11,150
+so basically whenever you make changes to the version in
+
+273
+00:15:22,150
+We have added another audio source for our sound effects.
+
+274
+00:15:58,160
+it's a dusty, sandy desert so we're going to need
+
+275
+00:16:40,160
+But what I'm going to do is just drag my
+
+276
+00:16:51,160
+So one more time, I'm just going to zoom in
+
+277
+00:16:57,160
+drop it on to the tank and then it will
+
+278
+00:17:32,170
+But this is using distance, but what that means is
+
+279
+00:17:37,170
+a bunch per unit I'm getting 10 at a time.
+
+280
+00:18:11,180
+Nothing too complex, but we do need two of them,
+
+281
+00:19:43,190
+But for those of you who are unfamiliar forgive me,
+
+282
+00:19:50,190
+I'm going to set the position in the transform component
+
+283
+00:20:00,200
+We just set the position here in the transform panel.
+
+284
+00:20:16,200
+Okay, so then we're going to get on to actually
+
+285
+00:20:28,200
+So we've split up our scripts in to a bunch
+
+286
+00:20:33,200
+and you've guessed it we're going to look in the
+
+287
+00:20:58,210
+any of the other components in Unity we need to
+
+288
+00:22:15,220
+the project is that you can just go and look
+
+289
+00:22:22,220
+so we've written comments explaining what every part of that
+
+290
+00:22:24,220
+does so when you get to the end of the
+
+291
+00:22:48,220
+In the script the things that we're going to do
+
+292
+00:23:10,230
+is to double-click on the name in the Script field
+
+293
+00:23:52,230
+and we're going to be working with a mix of
+
+294
+00:24:44,240
+so that we can reenable them and then start working,
+
+295
+00:25:08,250
+if you get rid of that, that will remove the
+
+296
+00:25:32,250
+If you want to write a number of different lines
+
+297
+00:25:57,260
+// will allow you to do a single line comment.
+
+298
+00:26:11,260
+Comments will not break code, they will just disable it
+
+299
+00:27:39,270
+and tweak how the game behaves, that's why they're public.
+
+300
+00:28:13,280
+So you'll note that we have the first one there
+
+301
+00:29:37,290
+So Speed is how fast the tank's going to drive.
+
+302
+00:29:39,290
+TurnSpeed, how many degrees it's going to turn over time.
+
+303
+00:29:53,290
+Then we've got clips for both so that when you
+
+304
+00:30:04,300
+and so we put in this small value of 0.2
+
+305
+00:31:24,310
+we need to use a string, which is it's name.
+
+306
+00:31:31,310
+for player1 we need to say input.getAxisHorizontal1 as a string.
+
+307
+00:31:51,310
+All that's going to do is store the name Horizontal
+
+308
+00:32:11,320
+So that's just going to store a reference to the
+
+309
+00:32:45,320
+and it keeps on getting higher and higher and higher
+
+310
+00:33:22,330
+but you could make a reference to another game object
+
+311
+00:33:30,330
+'okay, this script is attached to a particular game object,
+
+312
+00:33:43,330
+And this is called when this script is turned on,
+
+313
+00:34:09,340
+when they get turned back on OnEnabled will be called
+
+314
+00:34:17,340
+rigidbody to be kinematic when we turn the tank on.
+
+315
+00:34:20,340
+If it was kinematic then we'd have trouble moving it.
+
+316
+00:35:28,350
+care of that, so when we switch the tank on
+
+317
+00:37:05,370
+Well if you remember the tank has two audio sources.
+
+318
+00:37:12,370
+could be either of these, and what tends to happen
+
+319
+00:37:30,370
+we're actually going to drag the name of that component
+
+320
+00:37:47,370
+you can adjust it here, it's just this little slider.
+
+321
+00:38:21,380
+which looks very similar, is a couple of functions down
+
+322
+00:38:50,380
+you may have to look at exactly what I'm doing
+
+323
+00:39:43,390
+the value of two axis and it's storing their values.
+
+324
+00:40:10,400
+managed by it's own function so we're just going to
+
+325
+00:40:27,400
+So I'm going to leave the comment at the top,
+
+326
+00:42:00,420
+and after that we can put, on a new line,
+
+327
+00:42:48,420
+this condition, here, 1 and, &&, that's what that means,
+
+328
+00:43:18,430
+The reason we do that is that the InputValue is
+
+329
+00:44:51,440
+So the else is dealing with if we're driving around
+
+330
+00:45:21,450
+This is why I kind of layout code that way,
+
+331
+00:47:37,470
+the original pitch minus that range that we gave it
+
+332
+00:48:04,480
+we might want to redesign the game a little bit
+
+333
+00:48:08,480
+then this will still work, whatever we do with it.
+
+334
+00:48:19,480
+The last thing that we're going to do there is
+
+335
+00:49:06,490
+I'm selecting all of the if statement, so from the
+
+336
+00:49:14,490
+I'm going to copy, so control-C or command-C on mac,
+
+337
+00:49:21,490
+and paste them there, then the things that need changing
+
+338
+00:49:40,490
+we need to swap it around, so all you need
+
+339
+00:49:42,490
+to do is just retype that and retype that one.
+
+340
+00:50:06,500
+And then the other things are just the same thing,
+
+341
+00:50:10,500
+and we always want to make sure we play it.
+
+342
+00:50:52,500
+but I'm just going to keep that code up there
+
+343
+00:51:21,510
+And then the updates that we want to do with
+
+344
+00:51:27,510
+move the tank and we want to rotate the tank.
+
+345
+00:51:29,510
+So we just put a call to the functions that
+
+346
+00:53:14,530
+then it's going to go backwards along it's forwards vector.
+
+347
+00:53:21,530
+it's going to move the amount of Speed per frame.
+
+348
+00:54:00,540
+So what are we going to do with that vector?
+
+349
+00:54:03,540
+Now we've worked out what our movement's going to be
+
+350
+00:55:00,550
+So the first thing that we want to do is
+
+351
+00:55:45,550
+it actually deals with them in something called a Quaternion.
+
+352
+00:56:03,560
+and that's exactly what we're going to do right now.
+
+353
+00:56:18,560
+just be flipping over and, well that could be cool,
+
+354
+00:56:40,560
+So instead we're just going to put in 0f there.
+
+355
+00:56:55,560
+variable called turn which is a lower case t here,
+
+356
+00:57:04,570
+and created it you've created it with a lower case
+
+357
+00:57:06,570
+t because otherwise the compiler is going to get confused
+
+358
+00:58:37,580
+we will then assign something to them in the editor.
+
+359
+00:59:44,590
+We got the values and we were in charge of
+
+360
+00:59:57,590
+when we're idling it's going to play the right clip.
+
+361
+01:00:32,600
+they're already filled in, so it just reads them in
+
+362
+01:00:39,600
+What's in the inspector always overrides what's in the script.
+
+363
+01:00:43,600
+But we do need to fill in these 3 fields,
+
+364
+01:00:54,600
+it's not a clip, we're not going to be able
+
+365
+01:02:08,620
+So we've done that, so I can clear my console.
+
+366
+01:02:51,620
+Because you don't have one avatar for the person who's
+
+367
+01:03:25,630
+going to jump back and a quick recap of those.
+
+368
+01:04:44,640
+It goes back to normal and it tells me that
+
+369
+01:04:50,640
+Go to the prefab settings at the top, hit apply,
+
+370
+01:05:16,650
+Of course what you'll notice is that we don't have
+
+371
+00:00:05,000
+So what we're going to do in this one
+
+372
+00:00:07,000
+is we're going to put in our tank model
+
+373
+00:00:09,000
+and then that tank needs a number of different
+
+374
+00:00:30,000
+It's going to need one audio source to play
+
+375
+00:00:34,000
+it's going to need a second audio source to
+
+376
+00:00:51,000
+that we're going to drag and drop on there.
+
+377
+00:01:10,010
+most of them there are just parts of the
+
+378
+00:01:22,010
+So what you'll notice is that when you drag
+
+379
+00:01:24,010
+things in to the hierarchy it's going to position
+
+380
+00:01:35,010
+So what you'll find is that it's placed it
+
+381
+00:01:50,010
+and hover over the scene view and press F,
+
+382
+00:02:14,020
+objects in the game we need to put the
+
+383
+00:02:28,020
+but we want you to set that to Players.
+
+384
+00:03:09,030
+Then what you'll see is that it will say
+
+385
+00:03:17,030
+because we only need to apply it to the
+
+386
+00:03:56,030
+We're mostly going to use the Add Component button
+
+387
+00:03:58,040
+here and but you'll also notice that there's a
+
+388
+00:04:10,040
+and that's usually the quickest way to do it,
+
+389
+00:04:25,040
+There may be 2D equivalents of all of them,
+
+390
+00:04:50,040
+the physics engine, so there's a bunch of different
+
+391
+00:05:25,050
+we don't want it to jump up and down
+
+392
+00:05:39,050
+The arrow to the left of things is how
+
+393
+00:05:46,050
+So I'm going to check the box for Y
+
+394
+00:05:48,050
+and then I'm going to freeze rotation for X
+
+395
+00:05:56,050
+We don't want the tank to kind of roll,
+
+396
+00:06:47,060
+So it's another component that we need to add.
+
+397
+00:06:52,060
+and I'm going to type in 'Box' this time.
+
+398
+00:07:01,070
+so I'm just going to show that very quickly,
+
+399
+00:07:58,080
+It's going to be just stuck underneath the tank
+
+400
+00:09:00,090
+at your tank, it should be roughly the right
+
+401
+00:09:40,090
+extend the game, but what we want to do
+
+402
+00:11:33,110
+that's being expected, so I'm going to choose EngineIdle
+
+403
+00:11:44,110
+So one more time, click on the circle select
+
+404
+00:12:03,120
+So one more time, we've added an audio source
+
+405
+00:12:08,120
+and we have set EngineIdle as the clip to
+
+406
+00:12:24,120
+so the two sound effects that we're referring to
+
+407
+00:12:28,120
+So these tanks, as you saw in the view,
+
+408
+00:12:30,120
+have a variable range, you can hold down Fire.
+
+409
+00:12:46,120
+We're going to use the second audio source to
+
+410
+00:13:06,130
+adding a lot of components to an object is
+
+411
+00:13:28,130
+We do want to uncheck Play On Awake because
+
+412
+00:14:33,140
+drag and drop it in to that prefabs folder.
+
+413
+00:14:36,140
+You can either drag here to the empty space,
+
+414
+00:14:45,140
+another item in the list with the same icon,
+
+415
+00:14:54,140
+is that the tank is now highlighted in blue.
+
+416
+00:15:02,150
+Basically the other way to tell is by selecting
+
+417
+00:15:04,150
+the tank in the hierarchy you now get these
+
+418
+00:15:15,150
+you can update the asset that you just made.
+
+419
+00:15:29,150
+to put the tank in to that Prefabs folder.
+
+420
+00:16:01,160
+to see some dust trails coming off of these.
+
+421
+00:16:05,160
+if you look in the Prefabs folder you'll find
+
+422
+00:16:22,160
+or any of these kind of things that aren't
+
+423
+00:16:31,160
+that we've got here has a number of modules.
+
+424
+00:16:34,160
+So I'm just going to explain very briefly how
+
+425
+00:16:45,160
+so I want you to do that as well.
+
+426
+00:16:48,160
+it on to the name Tank in the hierarchy.
+
+427
+00:17:05,170
+it around I'm just going to show you briefly.
+
+428
+00:17:14,170
+is by having the Simulation Space set to World
+
+429
+00:17:25,170
+over time and you choose the amount of particle
+
+430
+00:17:28,170
+You might create bursts of particles every so often,
+
+431
+00:17:45,170
+Then what you'll notice is as I drag them
+
+432
+00:17:54,170
+So this curve basically creates at a certain size
+
+433
+00:18:00,180
+from the moment that they appear to the moment
+
+434
+00:18:41,180
+So I'm pressing Return on the mac to rename.
+
+435
+00:18:44,180
+You can press F2 on the PC just like
+
+436
+00:18:51,180
+In the Prefabs folder we've dragged our DustTrails on.
+
+437
+00:19:03,190
+it's attached to it, it will move with it
+
+438
+00:19:08,190
+And the distance will cause them to emit particles.
+
+439
+00:19:41,190
+It's probably easier for me to leave those up.
+
+440
+00:20:22,200
+Then I'm going to look in the Scripts folder
+
+441
+00:20:43,200
+creating behaviour for your game object and ways of
+
+442
+00:20:52,200
+in charge of allowing us to control the tank.
+
+443
+00:20:55,200
+And because scripts are just components the same as
+
+444
+00:21:30,210
+appears as one of the list of components there.
+
+445
+00:21:35,210
+Something quick to note is that some of you
+
+446
+00:21:37,210
+may have noticed that there is a Complete folder
+
+447
+00:22:26,220
+day and it's like overload, 'I can't remember everything
+
+448
+00:22:41,220
+and we've going to keep dragging and dropping scripts
+
+449
+00:23:07,230
+just through habit, you might have a preferred method,
+
+450
+00:23:17,230
+and that's going to open up your script editor
+
+451
+00:23:55,230
+So what you'll notice about this first script is
+
+452
+00:24:02,240
+Now why is that? Well that's what's called commenting.
+
+453
+00:24:09,240
+So if you are trying out programming and you've
+
+454
+00:24:12,240
+got an idea for something and you want to
+
+455
+00:24:32,240
+And you can just write notes if you're collaborating
+
+456
+00:24:34,240
+with someone, comments are useful, obviously to leave notes.
+
+457
+00:24:36,240
+Or if you have a terrible memory, like me,
+
+458
+00:24:42,240
+We've used comments to disable bits of the code
+
+459
+00:24:48,240
+the scripts would give you a load of warnings
+
+460
+00:25:48,250
+The other thing to mention is single line comments.
+
+461
+00:26:25,260
+Almost all scripts in Unity are going to have
+
+462
+00:26:49,260
+will only work within the function that they're created.
+
+463
+00:27:08,270
+Look back in Unity and you'll see the same
+
+464
+00:27:34,270
+for that component, and you can change things obviously,
+
+465
+00:27:59,280
+The other option is what we call Unity Script
+
+466
+00:28:02,280
+which is a Java Script-like syntax for Unity functions.
+
+467
+00:28:31,280
+But if we say one of these variables and
+
+468
+00:28:33,280
+it's one that you remember is an actual variable
+
+469
+00:29:05,290
+then we need to inform the UI to say
+
+470
+00:29:25,290
+So we have those setup in the input manager,
+
+471
+00:29:57,290
+you're stopping, again, we'll play those two different clips.
+
+472
+00:30:06,300
+and what you'll see later on is that we
+
+473
+00:30:24,300
+make a call to an input function in Unity
+
+474
+00:31:37,310
+So since this script is going to go on
+
+475
+00:32:30,320
+and then we can use it wherever we want,
+
+476
+00:32:41,320
+we vary around it's original pitch, because if we
+
+477
+00:32:50,320
+Okay, so first function there is the Awake function
+
+478
+00:32:56,320
+regardless of whether the tank is on or off
+
+479
+00:33:09,330
+So you'll see this a lot, you'll see GetComponent
+
+480
+00:33:12,330
+in Awake functions in a few of these scripts
+
+481
+00:33:16,330
+to a particular component on a particular game object.
+
+482
+00:33:34,330
+and grab the one that we put in to
+
+483
+00:34:01,340
+and so that when we turn them back on
+
+484
+00:34:07,340
+When they get turned off OnDisabled will be called,
+
+485
+00:34:11,340
+and we can use those to setup the various
+
+486
+00:34:25,340
+will be applied, so when you talk about moving
+
+487
+00:34:30,340
+moving the position to a particular place or moving
+
+488
+00:34:54,340
+Then you don't want that tank to keep moving
+
+489
+00:34:56,340
+when the round resets, you don't want that residual
+
+490
+00:34:58,350
+force being applied to it, so we use IsKinematic.
+
+491
+00:35:11,350
+object which is the hammer that hits the ball
+
+492
+00:35:22,350
+physics but you don't want physics forces to affect.
+
+493
+00:36:03,360
+So in Start, as I mentioned before, we're setting
+
+494
+00:36:44,360
+the last thing we need to do is store
+
+495
+00:36:51,360
+So one important difference to note here is that
+
+496
+00:36:58,370
+'oh, we're just going to use the Awake function
+
+497
+00:37:34,370
+And we'll do that after we've finished the script.
+
+498
+00:37:42,370
+to just grab the pitch property of that component.
+
+499
+00:37:45,370
+So what you'll see when you look there is
+
+500
+00:37:52,370
+and store it for us so we can randomise
+
+501
+00:38:05,380
+calculated so that's the best place to have it.
+
+502
+00:38:11,380
+So if the game is running 30 frames or
+
+503
+00:38:13,380
+60 frames it's running that many times per second.
+
+504
+00:38:41,380
+as I've started typing this I've got this autocomplete.
+
+505
+00:38:48,380
+and gets confused, so sometimes it won't come up,
+
+506
+00:38:55,380
+does come up I can use my arrow keys
+
+507
+00:39:22,390
+And then very similarly for the TurnAxis we're doing
+
+508
+00:40:07,400
+We're going to have all of the engine sounds
+
+509
+00:40:14,400
+so that every frame it's making sure that it's
+
+510
+00:40:40,400
+then we want to play the EngineDriving sound effect.
+
+511
+00:40:42,400
+If the tank is stationary then we want to
+
+512
+00:40:51,400
+So if we're moving and the EngineIdling sound effect
+
+513
+00:41:16,410
+and I'll explain this line after we've typed it,
+
+514
+00:41:30,410
+It's a left chevron, I don't know if that
+
+515
+00:42:14,420
+curly braces, or brackets as you guys call them,
+
+516
+00:42:17,420
+I tend to put them on a new line.
+
+517
+00:42:30,420
+So let's talk about this actual line of code,
+
+518
+00:42:38,420
+the MovementInputValue and then & and then another part
+
+519
+00:43:00,430
+So that first part is Mathf.Abs of the MovementInputValue.
+
+520
+00:43:21,430
+going to be a value from -1 to 1
+
+521
+00:43:30,430
+holding the up or down keys on the keyboard.
+
+522
+00:43:38,430
+So we need to convert this to be a
+
+523
+00:43:48,430
+you're driving slightly, and when it gets to 0.1
+
+524
+00:44:05,440
+in the vertical plane or in the horizontal axis
+
+525
+00:44:32,440
+So here's that example, if I press return now
+
+526
+00:44:43,440
+Okay, so now we've got some open and closed
+
+527
+00:44:48,440
+and we've got some open and closed brackets for
+
+528
+00:45:02,450
+So remember we've just said the tank is idling
+
+529
+00:45:07,450
+so it's not moving anywhere, so we only want
+
+530
+00:45:13,450
+So that's what we're going to check for next.
+
+531
+00:45:17,450
+after the opening brackets and before the closing one.
+
+532
+00:45:23,450
+so you can see that a bit more easily.
+
+533
+00:45:55,450
+Okay, so what this line is doing is saying
+
+534
+00:45:58,450
+'you know that audio source that's on the tank?
+
+535
+00:46:32,460
+to vary the pitch so that we don't have
+
+536
+00:47:02,470
+And then after a comma the second parameter is
+
+537
+00:47:27,470
+Okay so what we've done here is switched which
+
+538
+00:47:50,470
+0.8 plus the PitchRange is going to be 1.2.
+
+539
+00:47:53,470
+So we're saying set the pitch to a random
+
+540
+00:48:25,480
+play that clip again, because it's going to stop.
+
+541
+00:48:31,480
+This is just a simple note, whenever you change
+
+542
+00:48:36,480
+you do just need to call the play function.
+
+543
+00:49:01,490
+so that's within the brackets of the else statement.
+
+544
+00:49:04,490
+So I'm just going to show you this slowly,
+
+545
+00:49:27,490
+So as we've said before, the first one has
+
+546
+00:50:41,500
+numbers in programming and this is a way of
+
+547
+00:50:44,500
+telling the compiler which type of number we're using,
+
+548
+00:50:50,500
+So I'm going to move on a little bit,
+
+549
+00:51:34,510
+And that means that it's going to move in
+
+550
+00:51:38,510
+so all I'm going to do is put in
+
+551
+00:51:50,510
+need to do is put calls to those functions.
+
+552
+00:51:53,510
+So you'll see that we've added what we call
+
+553
+00:52:13,520
+So first of all we need to calculate the
+
+554
+00:52:15,520
+vector that the tank is going to move along.
+
+555
+00:52:31,520
+So we're going to create a vector3 called Movement
+
+556
+00:53:00,530
+It's creating a vector, in the tank's forward direction
+
+557
+00:53:04,530
+that's scaled by the amount of input it's receiving,
+
+558
+00:53:09,530
+wants to go forwards so it's going to be
+
+559
+00:53:26,530
+So per frame it's going to move 12 units.
+
+560
+00:53:50,530
+in Unity projects, it's just a way to guarantee
+
+561
+00:54:06,540
+we want to actually apply that to the rigidbody
+
+562
+00:54:08,540
+so the way we do that is we say
+
+563
+00:54:44,540
+to that movement then it's going to move relative
+
+564
+00:54:50,540
+Okay, so let's move on to the Turn function.
+
+565
+00:55:07,550
+we want a float, because we need to know
+
+566
+00:55:21,550
+We're going to again multiply it by the Speed,
+
+567
+00:55:27,550
+And again we're going to multiply it by time.deltaTime.
+
+568
+00:56:36,560
+pretty cool, but we're not going to do that.
+
+569
+00:56:42,560
+Again, we're using the f just to tell this
+
+570
+00:57:16,570
+so we're going to do something very similar to
+
+571
+00:57:54,570
+So switch back to Unity once you've done that
+
+572
+00:58:03,580
+or you might have some errors which will show
+
+573
+00:58:10,580
+save my script and switch back to the editor.
+
+574
+00:59:00,590
+I will have a list of all the errors
+
+575
+00:59:12,590
+So it says 'oh this doesn't make sense that
+
+576
+00:59:23,590
+If I save that and return back to Unity
+
+577
+00:59:31,590
+I'm just going to talk briefly about what we've
+
+578
+01:00:30,600
+so the player number, the speed, the turn speed,
+
+579
+01:00:37,600
+then they're not going to change in the script.
+
+580
+01:00:58,610
+We're instead going to just drag and drop the
+
+581
+01:01:11,610
+is just grab the name of the audio source
+
+582
+01:01:13,610
+by clicking here, and then drag and drop it,
+
+583
+01:01:29,610
+it's using the circle select button to the right
+
+584
+01:01:40,610
+and then clicking the circle select to the right
+
+585
+01:02:40,620
+we're using audio that we don't want to phase,
+
+586
+01:02:55,620
+looking at the same screen, playing the same game.
+
+587
+01:02:59,630
+So to have them playing back the same sound
+
+588
+01:03:02,630
+will create what's called phasing and it will just
+
+589
+01:03:09,630
+be some random situations where they've playing the same
+
+590
+01:03:11,630
+but each time they change where they're driving or
+
+591
+01:03:13,630
+rotating it will vary the pitch again so you're
+
+592
+01:03:17,630
+hopefully avoiding a lot of phasing with this approach.
+
+593
+01:03:59,640
+do that I'm just going to show you that
+
+594
+01:04:15,640
+is different, it's got the TankMovement script and it's
+
+595
+01:04:22,640
+are in bold, it's hard to tell unless you
+
+596
+01:04:26,640
+notice that the text here, Script, Player Number, etcetera
+
+597
+01:04:46,640
+the version in the scene is exactly the same
+
+598
+01:05:18,650
+the ability to move the camera around just yet
+
+599
+00:00:41,000
+that we're going to write a bit of.
+
+600
+00:00:49,000
+It's also going to have these particle effect
+
+601
+00:00:58,010
+Okay so let's start back at the editor
+
+602
+00:01:18,010
+and drop that in to the hierarchy specifically.
+
+603
+00:01:45,010
+so if you select anything in the hierarchy,
+
+604
+00:01:47,010
+the tank being the example that we want,
+
+605
+00:02:03,020
+So the tank will be one of two,
+
+606
+00:02:12,020
+between the tanks in the game and other
+
+607
+00:02:47,020
+so that we don't blow up the building,
+
+608
+00:02:51,020
+We just want to blow up the tanks.
+
+609
+00:02:59,030
+we're going to create a kind of blast
+
+610
+00:03:01,030
+radius for this thing, so, we need to
+
+611
+00:03:19,030
+part that has the collider, which will be
+
+612
+00:03:29,030
+and dropped it in to the hierarchy panel
+
+613
+00:04:00,040
+component button at the top of the screen
+
+614
+00:04:02,040
+with all of the same components in it.
+
+615
+00:04:06,040
+If you click on the Add Component button
+
+616
+00:04:28,040
+we're making a 3D game this time around
+
+617
+00:05:35,050
+So I'm going to refer to expanding or
+
+618
+00:05:51,050
+and Zee axis, as you guys would say.
+
+619
+00:05:58,060
+we don't want the tank to kind of
+
+620
+00:06:32,060
+How does physics work? Well the physics needs
+
+621
+00:06:42,060
+But it's not going to receive any events
+
+622
+00:06:55,060
+A Box Collider is what we need here.
+
+623
+00:07:05,070
+primitive colliders for a lot of these things.
+
+624
+00:07:17,070
+is governed by what we call primitive colliders.
+
+625
+00:07:45,070
+So I'm going to add my box collider,
+
+626
+00:07:52,070
+and we're going to add that on there.
+
+627
+00:08:02,080
+So sometimes what the, what Unity can do
+
+628
+00:08:05,080
+is it can look at a mesh component
+
+629
+00:08:10,080
+the collider needs to be as a result'.
+
+630
+00:08:35,080
+which is this toggle on and off here.
+
+631
+00:08:49,080
+And then in the size (1.5, 1.7, 1.6).
+
+632
+00:09:34,090
+So this is going to be a game
+
+633
+00:09:38,090
+There might be several more tanks if you
+
+634
+00:09:51,090
+playing this back and we vary the pitch
+
+635
+00:10:03,100
+So the quickest way to get to that,
+
+636
+00:10:13,100
+the only 'source' in the entire component list
+
+637
+00:10:17,100
+so I usually just tend to type 'sou'
+
+638
+00:10:32,100
+And then the first instance of choosing assets
+
+639
+00:10:41,100
+so it's basically the file that's in your
+
+640
+00:10:43,100
+project that this is going to play back.
+
+641
+00:10:56,100
+and list all of the assets that are
+
+642
+00:11:29,110
+So Unity knows to show me a list
+
+643
+00:11:39,110
+the window but if you double-click the name
+
+644
+00:12:26,120
+is the sound of charging up the weapon.
+
+645
+00:12:38,120
+it charges up and then you let go
+
+646
+00:13:15,130
+So I'm definitely working on the second one.
+
+647
+00:13:19,130
+Now we're going to use a script to
+
+648
+00:13:25,130
+So we're not going to assign that there.
+
+649
+00:13:33,130
+And that's kind of the basics of our
+
+650
+00:13:37,130
+my scene, so File - Save, or command-S
+
+651
+00:13:43,130
+when we've finished making our game managers towards
+
+652
+00:14:05,140
+Our tank needs to be stored as an
+
+653
+00:14:20,140
+denote where all of the intractable things are.
+
+654
+00:14:43,140
+When you've done that you'll see that it's
+
+655
+00:15:08,150
+You should see Prefab - Select, Revert, Apply
+
+656
+00:15:24,150
+We've made sure to uncheck play on awake
+
+657
+00:15:34,150
+as we want to, and what you'll notice
+
+658
+00:16:12,160
+and particle systems in Unity allow you to
+
+659
+00:16:42,160
+DustTrail and drop it on to the tank,
+
+660
+00:17:07,170
+You'll see as I move it around it
+
+661
+00:18:16,180
+So what we're going to do is to
+
+662
+00:18:23,180
+So select your first dust trail and then
+
+663
+00:18:25,180
+you can either right click and choose Duplicate
+
+664
+00:18:31,180
+and then we're going to rename those two.
+
+665
+00:18:39,180
+they have the same name, no big deal.
+
+666
+00:19:11,190
+And we've renamed them Left and Right DustTrails.
+
+667
+00:19:17,190
+So we're jumping ahead here with the slides.
+
+668
+00:19:20,190
+But those are the positions that you need
+
+669
+00:21:05,210
+The way that we're going to use today,
+
+670
+00:21:28,210
+So you should see that your TankMovement script
+
+671
+00:21:39,210
+in your project, ignore it, don't touch it.
+
+672
+00:21:42,210
+That's just the finished version for you to
+
+673
+00:21:54,210
+version that we're going to work on today.
+
+674
+00:22:13,220
+The advantage of having this completed version of
+
+675
+00:22:17,220
+through it afterwards, also the scripts in that
+
+676
+00:23:24,230
+For those of you on PC it may
+
+677
+00:23:26,230
+well be Visual Studio, but there's really no
+
+678
+00:23:34,230
+bit of software as long as the code
+
+679
+00:23:41,230
+Next, the thing that we need to explain
+
+680
+00:23:43,230
+for scripting during this training day is that
+
+681
+00:23:50,230
+and there are some that are totally complete
+
+682
+00:24:16,240
+disable it but not delete it you can
+
+683
+00:24:52,240
+you guys, or confuse you, so we just
+
+684
+00:24:54,240
+disabled a bunch of code to start out.
+
+685
+00:25:13,250
+So on line 13 delete those two characters.
+
+686
+00:25:55,250
+we've got single line comments, so you'll see
+
+687
+00:26:01,260
+Those are literally comments, they're just us telling
+
+688
+00:26:05,260
+what we're going to do in each function.
+
+689
+00:26:40,260
+it's just us labelling it to say that
+
+690
+00:26:55,260
+Yeah, so we create all these different variables
+
+691
+00:27:18,270
+them and reuse those values throughout the script.
+
+692
+00:27:42,270
+And then the private variables there are designed
+
+693
+00:28:38,280
+function of the coder will actually kick in
+
+694
+00:28:51,280
+to govern how many tanks there are and
+
+695
+00:29:13,290
+a 1 on it will be governing tank1'.
+
+696
+00:29:20,290
+and then the up, down, left, right arrows
+
+697
+00:29:23,290
+and the return key for the other tank.
+
+698
+00:29:35,290
+Then we've got some more self explanatory stuff.
+
+699
+00:30:12,300
+and either + or - that small differentiator
+
+700
+00:30:31,300
+So a string is a series of characters
+
+701
+00:30:33,300
+they might be a word or a sentence
+
+702
+00:30:46,300
+I'm just going to show it really quick.
+
+703
+00:30:50,300
+you don't need to do this yourself, but,
+
+704
+00:30:52,300
+this is our input manager, it's available from
+
+705
+00:30:58,310
+And you'll notice if you are used to
+
+706
+00:31:22,310
+the input from one of those specific axis
+
+707
+00:31:56,310
+so that it gets horizontal1 if it's player1,
+
+708
+00:33:54,330
+the way we're dealing with the tanks dying
+
+709
+00:34:32,340
+the rotation to kind of turn them around.
+
+710
+00:34:40,340
+which we'll use to drive the tank around.
+
+711
+00:34:43,340
+But basically if you don't want any forces
+
+712
+00:35:09,350
+a pinball game and you wanted a physics
+
+713
+00:35:17,350
+if just hit and fires out the ball.
+
+714
+00:35:38,350
+on to stop all the forces moving it
+
+715
+00:36:10,360
+so for player1 it's going to be Vertical1,
+
+716
+00:36:12,360
+and as we saw in the input inspector
+
+717
+00:36:22,360
+there just saying it's keyboard axis for player1.
+
+718
+00:37:14,370
+is it'll pick the first one it finds.
+
+719
+00:37:17,370
+So we want to be very specific about
+
+720
+00:37:21,370
+and guarantee that we know what we're doing.
+
+721
+00:37:28,370
+Instead of a clip that we're dragging on,
+
+722
+00:37:36,370
+But this is a reference specifically to that.
+
+723
+00:37:50,370
+It's just going to grab that original value
+
+724
+00:38:31,380
+What we're going to do here is m_MovementInputValue
+
+725
+00:38:46,380
+sometimes it doesn't quite know what you're doing
+
+726
+00:39:09,390
+and then GetAxis take a parameter and that
+
+727
+00:39:56,400
+is put a call to the EngineAudio function.
+
+728
+00:40:12,400
+put a call to that function in Update
+
+729
+00:40:46,400
+But we only actually need to change those
+
+730
+00:40:56,400
+If we're stationary and the EngineDriving sound effect
+
+731
+00:41:33,410
+depending on what you want to call it.
+
+732
+00:41:35,420
+And then 0.1f && Mathf.Abs (m_TurnInputValue) < 0.1f)
+
+733
+00:42:07,420
+so we've got the structure for us there.
+
+734
+00:42:18,420
+What Monodevelop likes to do is force you
+
+735
+00:42:20,420
+to not put them on a new line,
+
+736
+00:42:22,420
+it'll tend to put it next to the
+
+737
+00:42:24,420
+same line but you can just do undo,
+
+738
+00:42:34,420
+Okay, so you'll notice we've got two parts,
+
+739
+00:43:08,430
+So the absolute value of a float is
+
+740
+00:43:13,430
+So if it's 0.1 then it'll be 0.1,
+
+741
+00:43:16,430
+if it's -0.1 then it'll also be 0.1.
+
+742
+00:43:24,430
+with obviously 0 being a kind of idling.
+
+743
+00:43:27,430
+So for example if our MovementInputValue would be
+
+744
+00:43:35,430
+and when I'm holding up it'll be 1.
+
+745
+00:43:41,430
+positive number because we just want to compare
+
+746
+00:44:22,440
+is we're going to put the else statement.
+
+747
+00:44:41,440
+to do it slightly differently that's totally fine.
+
+748
+00:44:53,440
+the if is dealing with if we're idling.
+
+749
+00:45:15,450
+Also when James says within we just mean
+
+750
+00:45:27,450
+So this if statement is going to check
+
+751
+00:46:12,460
+so we need to do something about that.
+
+752
+00:46:15,460
+So what we're going to do is say
+
+753
+00:46:37,460
+So m_MovementAudio.pitch and that is equal to Random.Range.
+
+754
+00:47:31,470
+and then we've addressed the pitch and said
+
+755
+00:47:48,470
+so minus the PitchRange is going to be
+
+756
+00:48:15,480
+absolute value that would have to go back
+
+757
+00:48:51,480
+we need to do very very similar things
+
+758
+00:49:33,490
+So we check is the clip currently driving?
+
+759
+00:49:47,490
+For me this is line 76 and 78,
+
+760
+00:49:54,490
+But your second if statement there should say
+
+761
+00:50:17,500
+As we're going through the code just keep
+
+762
+00:50:21,500
+the script to make sure you save it
+
+763
+00:50:33,500
+So what that f is doing is saying
+
+764
+00:50:35,500
+treat this number as a floating point value.
+
+765
+00:50:56,500
+anyone still typing, they can still see it.
+
+766
+00:51:11,510
+what it's doing is running every physics step.
+
+767
+00:51:15,510
+what we call steps, so a bunch of
+
+768
+00:51:44,510
+All that we need to do in physics
+
+769
+00:51:48,510
+functions to deal with that so all we
+
+770
+00:51:57,510
+screen so you can see them move easily.
+
+771
+00:52:06,520
+what we need to do is two things,
+
+772
+00:52:17,520
+So for that we create a vector3 variable.
+
+773
+00:52:33,520
+and we're going to set it equal to
+
+774
+00:53:12,530
+If it's receiving an input value of -1
+
+775
+00:53:17,530
+We're next going to multiply that by Speed
+
+776
+00:53:32,530
+so we're going to do multiplied by time.deltaTime
+
+777
+00:53:35,530
+to instead make it proportional to a second,
+
+778
+00:53:40,530
+it's going to move 12 units every second.
+
+779
+00:54:30,540
+So if we moved it to just movement,
+
+780
+00:54:33,540
+if we'd missed out the Rigidbody.position in there
+
+781
+00:54:39,540
+around the centre of the world and never
+
+782
+00:54:52,540
+The Turn function is very slightly more complicated,
+
+783
+00:55:02,550
+create the amount that we're going to turn,
+
+784
+00:55:15,550
+we're going to give it the input value,
+
+785
+00:55:22,550
+but in this case it's the turn speed,
+
+786
+00:55:38,550
+but Unity doesn't deal with rotations in floats,
+
+787
+00:55:41,550
+it doesn't actually deal with them in vector3s,
+
+788
+00:55:48,550
+A quaternion is just a way of storing
+
+789
+00:56:14,560
+We know that when we're turning the tank
+
+790
+00:56:25,560
+just calculated that as James said, that's turn.
+
+791
+00:56:59,570
+and the function has an upper case T
+
+792
+00:57:01,570
+so make sure that when you've called it
+
+793
+00:57:14,570
+that we can use to turn the tank,
+
+794
+00:57:51,570
+and then we can return to the editor.
+
+795
+00:58:08,580
+So what I'm going to do is jut
+
+796
+00:58:16,580
+If you've done it correctly, what you'll see
+
+797
+00:58:18,580
+is if you just save briefly in Unity
+
+798
+00:58:24,580
+and you'll get an error at the bottom.
+
+799
+00:59:06,590
+it will show me which line it's on
+
+800
+00:59:19,590
+is I've put in four instead of the
+
+801
+00:59:28,590
+and then I'll get back to the actual
+
+802
+00:59:53,590
+We setup the audio so that we know
+
+803
+01:00:11,600
+But we can't play the game just yet,
+
+804
+01:01:48,610
+Once you've done those you can then save
+
+805
+01:01:50,610
+your scene, test play and you should no
+
+806
+01:02:02,620
+source hasn't been assigned, you need to probably
+
+807
+01:02:30,620
+So what you'll notice is that the pitch
+
+808
+01:02:34,620
+So the main idea with this is because
+
+809
+01:02:36,620
+we're using a multiplayer game on one screen
+
+810
+01:02:45,620
+it's going to playback at the same volume
+
+811
+01:03:23,630
+We've now assigned our variables so I'm just
+
+812
+01:03:27,630
+So we assigned our audio source, we dropped
+
+813
+01:03:37,630
+And then for driving we did the same.
+
+814
+01:03:40,630
+Now the next step, as you can see
+
+815
+01:03:42,630
+on this slide is to update the prefab.
+
+816
+01:04:05,640
+Currently my prefab's just got the audio sources
+
+817
+01:04:17,640
+got the different variables of that script assigned.
+
+818
+01:04:31,640
+That's just alerting me to the fact that
+
+819
+01:05:03,650
+will be the same as our updated version
+
+820
+01:05:26,650
+you know, it's off to find it's destiny.
+
+821
+01:05:29,650
+So that's that done, we've saved our scene.
+
+822
+00:00:14,000
+So the tank model looks like this
+
+823
+00:00:28,000
+so it can bump in to objects.
+
+824
+00:00:32,000
+back the sound of it driving around,
+
+825
+00:01:00,010
+and we will recap in a moment.
+
+826
+00:01:08,010
+assets that were made for the game,
+
+827
+00:01:26,010
+them at 0, unless they were a
+
+828
+00:01:33,010
+isn't a prefab, it's just a model.
+
+829
+00:01:37,010
+right in the centre of the view,
+
+830
+00:02:30,020
+And why do we do that James?
+
+831
+00:02:42,020
+That's going to find all the colliders,
+
+832
+00:03:06,030
+this particular layer and will restrict that
+
+833
+00:03:36,030
+For the change layer we chose it
+
+834
+00:04:17,040
+So for example I would type 'rig'
+
+835
+00:04:30,040
+so try and avoid adding a 2D
+
+836
+00:05:00,050
+Basically what we do by adding rigidbody
+
+837
+00:05:02,050
+is say that this particular object is
+
+838
+00:05:29,050
+by checking the Y box by Constraints.
+
+839
+00:05:32,050
+So make sure you have Constraints expanded.
+
+840
+00:05:37,050
+collapsing things in Unity at various points
+
+841
+00:05:43,050
+open these up to see further settings.
+
+842
+00:06:15,060
+A quick recap, we've added the rigidbody,
+
+843
+00:06:17,060
+we need to constrain positions and rotation.
+
+844
+00:06:20,060
+So we've checked freeze position for Y
+
+845
+00:06:36,060
+actually make it work, so the rigidbody
+
+846
+00:07:03,070
+is that we've used what we call
+
+847
+00:07:22,070
+what we call primitive shapes, spheres, capsules,
+
+848
+00:07:36,070
+The tank doesn't need a really detailed
+
+849
+00:07:43,070
+and that's going to be just fine.
+
+850
+00:07:48,070
+so search in the Add Component button,
+
+851
+00:07:56,070
+that it's not quite the right size.
+
+852
+00:08:30,080
+ways that we can setup our collider.
+
+853
+00:08:40,080
+for this thing, so the centre value
+
+854
+00:09:02,090
+size to fit and encompass the tank.
+
+855
+00:09:06,090
+remind ourselves, we've added a box collider
+
+856
+00:09:11,090
+and on that box collider we've changed
+
+857
+00:09:36,090
+that's got two different tanks in it.
+
+858
+00:10:10,100
+but I know an audio source has
+
+859
+00:10:25,100
+because the tank's engine is always running,
+
+860
+00:10:27,100
+whether it's driving or whether it's idling,
+
+861
+00:11:02,110
+field that you can drag something to
+
+862
+00:11:14,110
+and for the output I can set
+
+863
+00:11:20,110
+that are valid to assign it to.
+
+864
+00:11:31,110
+of audio clips because that's the type
+
+865
+00:11:54,110
+select the audio clips in the project,
+
+866
+00:12:13,120
+to make sure that it constantly plays.
+
+867
+00:12:20,120
+be for sound effects, so the tank,
+
+868
+00:12:42,120
+the end it will just fire anyway.
+
+869
+00:12:55,120
+if not you can just type S-O-U
+
+870
+00:13:08,130
+just to collapse them to make space.
+
+871
+00:13:12,130
+box collider and my first audio source.
+
+872
+00:14:07,140
+asset in the project, that's really important.
+
+873
+00:14:13,140
+in the prefab of the level art
+
+874
+00:14:47,140
+this blue cube means it's a prefab.
+
+875
+00:15:00,150
+and they also get highlighted in blue.
+
+876
+00:15:13,150
+the active scene that you've got open
+
+877
+00:15:27,150
+and then we've selected our Prefabs folder
+
+878
+00:15:38,150
+it's got everything that we just setup.
+
+879
+00:15:40,150
+Prefabs are that way of kind of
+
+880
+00:15:48,150
+And hopefully everybody has saved their scene.
+
+881
+00:15:55,150
+Okay, so our tanks are driving around,
+
+882
+00:16:53,160
+so you can see a bit better.
+
+883
+00:16:55,160
+I grab DustTrail and drag it up,
+
+884
+00:17:03,170
+So this DustTrail, if I just drag
+
+885
+00:17:27,170
+you want to emit at any time.
+
+886
+00:17:43,170
+and they keep, kind of, moving around.
+
+887
+00:17:50,170
+and that's because our Size Over Lifetime
+
+888
+00:18:03,180
+So the lifetime of those particles means
+
+889
+00:18:05,180
+that they're getting smaller using this curve.
+
+890
+00:19:25,190
+who are ready the position of the
+
+891
+00:20:10,200
+It should look like this and this.
+
+892
+00:20:38,200
+TankMovement is the script that you need
+
+893
+00:20:40,200
+Now scripts are components, they're ways of
+
+894
+00:20:47,200
+governing how the entire game will play.
+
+895
+00:20:50,200
+This particular example is going to be
+
+896
+00:21:09,210
+is just a drag and drop method.
+
+897
+00:21:52,210
+There's one version that's complete and one
+
+898
+00:22:05,220
+So when you search under Add Component
+
+899
+00:22:07,220
+you'll see that there's two of everything.
+
+900
+00:22:31,220
+I didn't really understand their accents anyway'
+
+901
+00:22:52,220
+setup the audio, we're going to setup
+
+902
+00:22:58,230
+So without further ado, let's get in
+
+903
+00:23:15,230
+So you can double-click here on TankMovement
+
+904
+00:23:36,230
+and the lines, everything, looks the same
+
+905
+00:23:38,230
+it's all going to work out fine.
+
+906
+00:23:47,230
+there are scripts that are partially completed
+
+907
+00:23:59,240
+that there's some of it in grey.
+
+908
+00:24:18,240
+just put in what's called a comment.
+
+909
+00:24:29,240
+'this variable rocks, it's my favourite variable'.
+
+910
+00:24:38,240
+you'll want to leave notes for yourself,
+
+911
+00:24:40,240
+then that's another good thing to do.
+
+912
+00:24:57,250
+But it's very simple to undisable it,
+
+913
+00:25:00,250
+we just need to remove the comments.
+
+914
+00:25:22,250
+but you also need to scroll down
+
+915
+00:25:39,250
+and then the reverse at the end.
+
+916
+00:26:03,260
+you information, so we're telling you roughly
+
+917
+00:26:18,260
+will not run it, it will just
+
+918
+00:27:01,270
+often if they're public variables for example,
+
+919
+00:27:14,270
+These are all our public variables setup.
+
+920
+00:27:24,270
+or tweak during our game design phase
+
+921
+00:27:27,270
+then they're likely to be private variables.
+
+922
+00:27:44,270
+to just create functionality within the game.
+
+923
+00:28:10,280
+Okay, so, first off our public variables.
+
+924
+00:28:17,280
+So we have public, that's the accessibility.
+
+925
+00:28:35,280
+then you'll see that hopefully the autocomplete
+
+926
+00:28:42,280
+You can autocomplete by typing any part
+
+927
+00:28:53,280
+which controls are assigned to which tanks.
+
+928
+00:29:18,290
+and spacebar for one of the controls
+
+929
+00:29:29,290
+but the PlayerNumber is there to define
+
+930
+00:29:48,290
+audio source that we added which is
+
+931
+00:29:50,290
+going to have our EngineIdling and EngineDriving
+
+932
+00:29:55,290
+holding down a key to drive or
+
+933
+00:30:10,300
+to keep changing between the current pitch
+
+934
+00:30:43,300
+then you've got fire buttons, Fire1, etcetera.
+
+935
+00:31:02,310
+what you normally see, we've basically setup
+
+936
+00:31:10,310
+We've got Fire1 and it's got those,
+
+937
+00:31:28,310
+the horizontal controls, or the turning controls
+
+938
+00:32:00,320
+And then likewise we've got the TurnAxisName.
+
+939
+00:32:15,320
+tank's rigidbody and we're going to use
+
+940
+00:32:17,320
+that to actually move the tank around.
+
+941
+00:32:25,320
+so when we've actually got the input
+
+942
+00:33:02,330
+So all we're doing there is using
+
+943
+00:33:06,330
+to store that reference to the rigidbody.
+
+944
+00:33:14,330
+and basically it's just storing a reference
+
+945
+00:33:32,330
+look at the list of components there
+
+946
+00:33:36,330
+these angled brackets', Rigidbody being the type.
+
+947
+00:33:40,330
+Okay, so the next function is OnEnable.
+
+948
+00:33:49,330
+but before any of the updates happen.
+
+949
+00:34:03,340
+for the next round OnEnable is called.
+
+950
+00:34:15,340
+So for example we don't want the
+
+951
+00:34:22,340
+So kinematic just means that no forces
+
+952
+00:34:34,340
+Or you're adding a force, you're basically
+
+953
+00:35:03,350
+basically means no forces can affect it.
+
+954
+00:35:06,350
+So for example if you were making
+
+955
+00:35:30,350
+we make sure it stops being kinematic
+
+956
+00:35:48,350
+so it doesn't start driving straight away,
+
+957
+00:35:55,350
+After OnEnable and OnDisable we've got Start.
+
+958
+00:36:15,360
+that's going to call the correct axis.
+
+959
+00:36:20,360
+and we've added in a little note
+
+960
+00:36:32,360
+you'll see that we've added in GamePad
+
+961
+00:36:34,360
+axis and all those kind of things,
+
+962
+00:37:04,370
+So why aren't we doing that now?
+
+963
+00:37:19,370
+the one that we're using for movement
+
+964
+00:37:32,370
+and drop it on to the script.
+
+965
+00:37:39,370
+Once we've assigned that we can .pitch
+
+966
+00:38:16,380
+And we use it to store Input
+
+967
+00:38:26,380
+so you'll see that in a moment.
+
+968
+00:38:58,390
+to just go between these different things
+
+969
+00:39:15,390
+So you remember we setup that string?
+
+970
+00:39:41,390
+So all that's doing is it's finding
+
+971
+00:40:00,400
+You do this by typing EngineAudio ();
+
+972
+00:40:35,400
+So the basis of this function is
+
+973
+00:41:32,410
+makes sense, or a left angle bracket,
+
+974
+00:43:33,430
+When I'm holding back it'll be -1
+
+975
+00:43:43,430
+it with 0.1, we want to know
+
+976
+00:43:51,430
+then you know that you're driving somewhat.
+
+977
+00:44:46,440
+brackets for if the tank is moving
+
+978
+00:45:01,450
+we're going to need another if statement.
+
+979
+00:45:09,450
+it to do anything if the clip
+
+980
+00:45:29,450
+that audio source that we gave it
+
+981
+00:45:35,450
+We're going to say if (m_MovementAudio.clip ==
+
+982
+00:46:06,460
+it's checking whether something is the same
+
+983
+00:46:16,460
+m_MovementAudio.clip and then set that to EngineIdling.
+
+984
+00:46:30,460
+But that's not enough, we also want
+
+985
+00:48:11,480
+We try to avoid what we call
+
+986
+00:48:13,480
+magic numbers, so just plugging in an
+
+987
+00:48:34,480
+clips on an audio source through code
+
+988
+00:48:59,490
+and paste it within the else statement
+
+989
+00:49:29,490
+handles if you're idling, we check if
+
+990
+00:49:38,490
+opposite of that, if it's currently idling
+
+991
+00:50:01,500
+so if you're playing the idling clip
+
+992
+00:50:07,500
+we always want to randomise the pitch
+
+993
+00:50:23,500
+again in case you lose any work.
+
+994
+00:50:29,500
+value of MovementInput is less than 0.1f.
+
+995
+00:50:47,500
+so we always want to use floats,
+
+996
+00:50:49,500
+so put an f at the end.
+
+997
+00:51:04,510
+Well it's a similar name to Update,
+
+998
+00:51:06,510
+but instead of running every rendered frame,
+
+999
+00:51:17,510
+instances where it updates itself every second.
+
+1000
+00:51:31,510
+handle that in to the FixedUpdate function.
+
+1001
+00:52:42,520
+And that's going to be multiplied by
+
+1002
+00:52:48,520
+And that's going to be multiplied by
+
+1003
+00:53:19,530
+so instead of moving 1 per frame
+
+1004
+00:53:47,530
+You'll see a lot of times time.deltaTime
+
+1005
+00:53:58,540
+so don't worry about that too much.
+
+1006
+00:54:25,540
+is it moves a rigidbody to the
+
+1007
+00:54:37,540
+then it would always move around just
+
+1008
+00:54:42,540
+So if we add the current position
+
+1009
+00:55:04,550
+and instead of it being a vector
+
+1010
+00:55:10,550
+how many degrees we're going to turn
+
+1011
+00:55:33,550
+So what this is doing is creating
+
+1012
+00:55:50,550
+a rotation and that's kind of what
+
+1013
+00:55:57,550
+but we can feed in a vector3
+
+1014
+00:56:01,560
+to turn it in to a quaternion,
+
+1015
+00:56:20,560
+but we're not going to do that.
+
+1016
+00:56:45,560
+that they're float values, so a vector3
+
+1017
+00:56:47,560
+is made up of 3 float values
+
+1018
+00:56:49,560
+and that's what this quaternion is expecting.
+
+1019
+00:57:12,570
+Okay, so now we've created that quaternion
+
+1020
+00:57:22,570
+.MoveRotation, so instead of MovePosition it's MoveRotation
+
+1021
+00:57:27,570
+and again we need it to be
+
+1022
+00:57:34,570
+but you can't add two quatrains together,
+
+1023
+00:57:44,570
+by the turn rotation that we've created.
+
+1024
+00:57:47,570
+And that's all there is to it.
+
+1025
+00:57:49,570
+Yeah, when you're done, save your scripts
+
+1026
+00:57:56,570
+and what you'll see that either your
+
+1027
+00:58:05,580
+at the bottom in the console window.
+
+1028
+00:58:13,580
+and see if I've made any errors.
+
+1029
+00:58:20,580
+and then press Play at the top.
+
+1030
+00:58:22,580
+Not a lot is going to happen,
+
+1031
+00:58:35,580
+in a script the idea is that
+
+1032
+00:58:42,580
+add an error in to my script.
+
+1033
+00:58:45,580
+So I'm going to put in another
+
+1034
+00:58:53,580
+if I go to Window - Console,
+
+1035
+00:59:04,590
+The thing that I just put in,
+
+1036
+01:00:13,600
+now that's because we need to populate
+
+1037
+01:00:24,600
+And because we created some of those
+
+1038
+01:00:47,600
+movement audio and engine idling and driving.
+
+1039
+01:00:52,600
+first one there is an audio source,
+
+1040
+01:01:00,610
+audio source that we want to use.
+
+1041
+01:01:21,610
+That's going to assign anything that's being
+
+1042
+01:01:27,610
+The other two should be straight forward,
+
+1043
+01:01:36,610
+And the first one is engine idling,
+
+1044
+01:01:54,610
+the errors that we were getting before
+
+1045
+01:02:54,620
+playing the game, you've got two people
+
+1046
+01:03:07,630
+You know, they could overlap, there could
+
+1047
+01:03:29,630
+it on to the Movement Audio variable.
+
+1048
+01:03:32,630
+And for EngineIdling we used circle select
+
+1049
+01:03:53,630
+you'll see up at the top Prefab
+
+1050
+01:04:12,640
+in the hierarchy or our current scene
+
+1051
+01:04:20,640
+What you'll also notice is that these
+
+1052
+01:04:35,640
+So as soon as I update the
+
+1053
+01:04:54,640
+and then you can save your scene.
+
+1054
+01:05:12,650
+been able to play test the game.
+
+1055
+01:05:14,650
+I'm just going to turn that down.
+
+1056
+01:05:20,650
+so it's kind of a boring game
+
+1057
+01:05:31,650
+And that's the end of phase 2.
+
+1058
+00:00:01,000
+So phase two - tank creation.
+
+1059
+00:00:20,000
+it's going to need a collider,
+
+1060
+00:00:38,000
+so like shooting, things like that.
+
+1061
+00:00:39,000
+And then this Tank Movement script
+
+1062
+00:01:04,010
+jump in to the Models folder.
+
+1063
+00:01:14,010
+And we are going to grab
+
+1064
+00:01:16,010
+hold of the tank and drag
+
+1065
+00:01:43,010
+let's just learn a quick shortcut,
+
+1066
+00:01:59,020
+So once you've framed your tank
+
+1067
+00:02:01,020
+we can start working on it.
+
+1068
+00:02:16,020
+tank on to a particular layer.
+
+1069
+00:02:26,020
+Currently it'll be set to Default
+
+1070
+00:02:49,020
+or the ground or anything else.
+
+1071
+00:02:57,020
+So basically whenever a shell lands
+
+1072
+00:03:21,030
+the parent object of the tank.
+
+1073
+00:03:31,030
+at the top of the inspector,
+
+1074
+00:03:33,030
+we've set the layer to Players.
+
+1075
+00:03:38,030
+to be 'no, this object only'
+
+1076
+00:04:21,040
+Another important note, when you're adding
+
+1077
+00:05:08,050
+be done using an API or
+
+1078
+00:05:10,050
+scripting that controls the rigidbody system.
+
+1079
+00:05:23,050
+and rotating around the Y axis
+
+1080
+00:06:05,060
+So if you're ever making games
+
+1081
+00:06:22,060
+and X and Z or Zee.
+
+1082
+00:07:08,070
+We haven't used a detailed collider
+
+1083
+00:07:10,070
+for pretty much anything at all.
+
+1084
+00:07:20,070
+So called 'primitives' because they are
+
+1085
+00:07:31,070
+and things are differently sized capsules
+
+1086
+00:08:20,080
+the physics engine doesn't check that,
+
+1087
+00:09:13,090
+the centre to (0, 0.85, 0).
+
+1088
+00:09:16,090
+So remember I'm saying these in
+
+1089
+00:09:42,090
+is make sure that these tanks
+
+1090
+00:09:44,090
+aren't all playing exactly the same
+
+1091
+00:09:46,090
+audio clip at the same pitch
+
+1092
+00:09:57,090
+on this tank, the first one
+
+1093
+00:10:29,100
+so we want to check Loop.
+
+1094
+00:11:07,110
+on the box collider I could
+
+1095
+00:12:11,120
+play back and we've checked 'loop'
+
+1096
+00:12:53,120
+if you typed in a search,
+
+1097
+00:13:21,130
+tell this audio source which particular
+
+1098
+00:13:51,130
+created by a game manager object
+
+1099
+00:14:24,140
+we'll save it as a prefab.
+
+1100
+00:15:51,150
+If not please do that now.
+
+1101
+00:16:03,160
+So we've created those for you.
+
+1102
+00:16:10,160
+These dust trails are particle systems
+
+1103
+00:16:17,160
+flat sprite objects that are creating
+
+1104
+00:16:19,160
+the effect of dust or sparks
+
+1105
+00:16:46,160
+So grab DustTrail prefab and drop
+
+1106
+00:16:59,170
+appear as a child object here.
+
+1107
+00:17:47,170
+they are appearing and getting smaller
+
+1108
+00:18:02,180
+they disappear, what's going to happen.
+
+1109
+00:18:09,180
+So that's our basic particle system.
+
+1110
+00:18:20,180
+Select it and then duplicate it.
+
+1111
+00:18:46,180
+your operating system to rename things
+
+1112
+00:18:55,180
+And we've made then child objects.
+
+1113
+00:18:57,190
+So when you see something indented
+
+1114
+00:19:00,190
+under something else in the hierarchy,
+
+1115
+00:19:01,190
+we call that a child object,
+
+1116
+00:19:27,190
+LeftDustTrail should be (-0.5, 0. -0.75).
+
+1117
+00:19:48,190
+what I mean, so the LeftDustTrail
+
+1118
+00:21:00,210
+attach them to a game object
+
+1119
+00:21:19,210
+And I'm going to grab TankMovement
+
+1120
+00:21:22,210
+and drop it on to Tank.
+
+1121
+00:21:48,210
+The downside is that we've got
+
+1122
+00:22:29,220
+that those dumb British guys said,
+
+1123
+00:22:39,220
+We've dragged on our TankMovement script
+
+1124
+00:22:56,220
+and we're going to setup turning.
+
+1125
+00:23:00,230
+to our first bit of scripting.
+
+1126
+00:23:23,230
+if you haven't setup something different.
+
+1127
+00:24:22,240
+you can write in, you know,
+
+1128
+00:24:46,240
+if we didn't do that then
+
+1129
+00:25:17,250
+You'll then see the syntax colors
+
+1130
+00:25:50,250
+You'll notice that in these other
+
+1131
+00:26:32,260
+And that is actually the reason
+
+1132
+00:26:38,260
+That m_ doesn't' change any functionality
+
+1133
+00:26:57,260
+and we know that if we're
+
+1134
+00:26:59,270
+referring to something that we setup
+
+1135
+00:27:10,270
+fields here, so Player Number, Speed,
+
+1136
+00:27:30,270
+So public variable will invariably be
+
+1137
+00:28:07,280
+But we prefer to use C#.
+
+1138
+00:28:20,280
+int, for integer, a whole number,
+
+1139
+00:28:40,280
+and remind you to do that.
+
+1140
+00:28:48,280
+The PlayerNumber, what does that do?
+
+1141
+00:29:27,290
+which we'll show you as well,
+
+1142
+00:29:44,290
+AudioSource, MovementAudio, so that's our first
+
+1143
+00:29:59,300
+And then we have pitch range.
+
+1144
+00:30:39,300
+something like horizontal as one axis,
+
+1145
+00:30:48,300
+If you just watch the screen
+
+1146
+00:30:54,300
+Edit - Project Settings - Input.
+
+1147
+00:31:04,310
+a UI 1 and 2 controls.
+
+1148
+00:31:20,310
+Okay so in order to get
+
+1149
+00:31:39,310
+multiple different tanks we need to
+
+1150
+00:32:03,320
+Sorry, that was TurnAxis is horizontal
+
+1151
+00:32:09,320
+Then we've got a rigidbody component.
+
+1152
+00:32:23,320
+and these are the input values
+
+1153
+00:32:27,320
+we've used Input.GetAxis, we'll store that
+
+1154
+00:32:37,320
+So rather than varying around the
+
+1155
+00:32:59,330
+when the scene very first starts.
+
+1156
+00:33:19,330
+Now here we're saying just GetComponent
+
+1157
+00:33:28,330
+We're just saying GetComponent, which says
+
+1158
+00:33:46,330
+so it'll be called after Awake
+
+1159
+00:33:51,330
+So what we're doing in OnEnable,
+
+1160
+00:33:58,340
+We're setting them to be inactive
+
+1161
+00:34:38,340
+We're using a function called MovePosition
+
+1162
+00:34:50,340
+but that's when it actually explodes
+
+1163
+00:34:52,340
+and dies, as we put it.
+
+1164
+00:35:20,350
+So kinematic is if you want
+
+1165
+00:35:46,350
+are reset the values for Input.
+
+1166
+00:36:07,360
+the movement axis vertical + PlayerNumber,
+
+1167
+00:36:36,360
+so you can just extend that.
+
+1168
+00:36:40,360
+Okay, so we're setting up those
+
+1169
+00:36:46,360
+the original pitch of the MovementAudio,
+
+1170
+00:36:55,360
+what we did is to say
+
+1171
+00:38:01,380
+is store the values of Input.
+
+1172
+00:38:03,380
+Because Update is where Input is
+
+1173
+00:38:08,380
+So Update is running every frame.
+
+1174
+00:38:52,380
+and just double check your code.
+
+1175
+00:39:52,390
+where we actually move the tank.
+
+1176
+00:40:25,400
+and we're going to complete it.
+
+1177
+00:40:31,400
+a few times to move down.
+
+1178
+00:41:03,410
+if statement and an else statement
+
+1179
+00:41:09,410
+So in the if statement type
+
+1180
+00:42:02,420
+open brackets, brackets, and closed brackets,
+
+1181
+00:42:28,420
+it's a little tip for Monodevelop.
+
+1182
+00:42:36,420
+we've got one part that's about
+
+1183
+00:42:54,420
+also this condition must be true
+
+1184
+00:43:04,430
+if that is less than 0.1f.
+
+1185
+00:43:12,430
+just the positive version of it.
+
+1186
+00:43:45,430
+whether you're driving backwards, driving forwards,
+
+1187
+00:44:25,440
+So outside of the if statement
+
+1188
+00:45:11,450
+that we're currently playing is driving.
+
+1189
+00:46:02,460
+If that clip is equal to
+
+1190
+00:47:29,470
+clip the audio source is playing
+
+1191
+00:47:33,470
+set it to a random value
+
+1192
+00:47:35,470
+in a range that is between
+
+1193
+00:47:43,470
+So the original pitch I think
+
+1194
+00:48:17,480
+in to the code to change.
+
+1195
+00:48:21,480
+once we've changed the clip that
+
+1196
+00:48:43,480
+capital letter P for Play there.
+
+1197
+00:48:56,480
+is copy that inner if statement
+
+1198
+00:49:09,490
+opening if to the closing bracket
+
+1199
+00:49:31,490
+it's currently driving we set it.
+
+1200
+00:50:03,500
+don't do that, play the EngineDriving.
+
+1201
+00:50:38,500
+Because there's multiple different types of
+
+1202
+00:50:54,500
+and type down here so hopefully
+
+1203
+00:51:01,510
+In FixedUpdate, what does that do?
+
+1204
+00:51:13,510
+So the physics engine will run
+
+1205
+00:52:00,520
+And they are Move and Turn.
+
+1206
+00:52:11,520
+and we need to move it.
+
+1207
+00:52:58,530
+Okay, so what is that doing?
+
+1208
+00:53:56,530
+you're instead doing it per second
+
+1209
+00:54:28,540
+absolute position that you give it.
+
+1210
+00:55:13,550
+In order to create this float
+
+1211
+00:55:43,550
+like it shows on the inspector,
+
+1212
+00:56:05,560
+So I'm going to say Quaternion.Euler
+
+1213
+00:56:30,560
+we'll put in our variable name.
+
+1214
+00:56:53,560
+A quick note, we're created a
+
+1215
+00:57:08,570
+between the variable and the function.
+
+1216
+00:57:36,570
+it doesn't actually make any sense.
+
+1217
+00:57:42,570
+rigidbody's rotation and then we multiply
+
+1218
+00:57:59,580
+copied it out exactly correctly and
+
+1219
+00:58:01,580
+understood everything and it's all cool,
+
+1220
+00:58:28,580
+You'll see this unassigned reference exception.
+
+1221
+00:58:33,580
+Basically whenever we create public variables
+
+1222
+00:58:47,580
+value in here, for no reason
+
+1223
+00:59:17,590
+Because what I've done there is,
+
+1224
+00:59:21,590
+three values that it was expecting.
+
+1225
+00:59:25,590
+it will recompile, it will think,
+
+1226
+00:59:33,590
+just done to refresh everyone's memory,
+
+1227
+00:59:37,590
+So in this script we handled
+
+1228
+00:59:39,590
+getting the input for the tank,
+
+1229
+00:59:48,590
+reading those values and applying them
+
+1230
+01:00:06,600
+we returned to Unity and we
+
+1231
+01:00:15,600
+the script and it's public variables.
+
+1232
+01:00:21,600
+So TankMovement should look like this.
+
+1233
+01:00:34,600
+and if I change them here.
+
+1234
+01:00:50,600
+So as I said earlier the
+
+1235
+01:01:04,610
+is being played back by the
+
+1236
+01:01:19,610
+Drop it on to Movement Audio.
+
+1237
+01:01:23,610
+played via that variable to play
+
+1238
+01:01:25,610
+out of that audio source component.
+
+1239
+01:01:31,610
+of the field to pop open
+
+1240
+01:01:42,610
+right of engine driving and choosing
+
+1241
+01:01:57,610
+were what's called an unassigned reference.
+
+1242
+01:02:00,620
+'hey, this MovementAudio thing, this audio
+
+1243
+01:02:42,620
+it's what we call 2D audio,
+
+1244
+01:03:20,630
+So that is our TankMovement script.
+
+1245
+01:04:01,640
+what I've got here is different
+
+1246
+01:04:10,640
+But my version of that prefab
+
+1247
+01:04:24,640
+look at something that isn't involved
+
+1248
+01:04:33,640
+these are different to the prefab.
+
+1249
+01:04:37,640
+prefab with these settings by hitting
+
+1250
+01:04:39,640
+apply you watch and you'll see
+
+1251
+01:04:41,640
+that these aren't bold any more.
+
+1252
+01:04:59,650
+at the top of the inspector
+
+1253
+01:05:22,650
+where the tank just disappears and
+
+1254
+00:00:11,000
+components in order to function.
+
+1255
+00:00:26,000
+That's for interactions with things,
+
+1256
+00:00:44,000
+And then when we're done
+
+1257
+00:01:28,010
+prefab with a predetermined position.
+
+1258
+00:02:33,020
+So when the shells explode
+
+1259
+00:02:40,020
+but you will do later.
+
+1260
+00:03:27,030
+We've brought our tank model
+
+1261
+00:03:50,030
+component that we just saw.
+
+1262
+00:04:19,040
+to get straight to rigidbody.
+
+1263
+00:04:48,040
+The rigidbody component basically invokes
+
+1264
+00:05:15,050
+Our rigidbody, first of all,
+
+1265
+00:05:18,050
+will need some additional settings,
+
+1266
+00:06:34,060
+some kind of collision to
+
+1267
+00:08:00,080
+and it looks like this.
+
+1268
+00:08:18,080
+which are these child objects,
+
+1269
+00:09:08,090
+to our tank game object
+
+1270
+00:09:29,090
+this tank to playback audio
+
+1271
+00:09:59,100
+being for our engine sounds.
+
+1272
+00:10:35,100
+is what we see next.
+
+1273
+00:12:00,120
+to assign them like that.
+
+1274
+00:12:49,120
+One more time, Add Component,
+
+1275
+00:13:04,130
+What's quite useful when we're
+
+1276
+00:13:41,130
+And then because our tank,
+
+1277
+00:14:42,140
+like that, and let go.
+
+1278
+00:15:06,150
+prefab options at the top.
+
+1279
+00:15:19,150
+So just a quick recap.
+
+1280
+00:16:14,160
+basically spawn a number of
+
+1281
+00:16:24,160
+made up of 3D meshes.
+
+1282
+00:16:26,160
+So they're just for effects.
+
+1283
+00:17:18,170
+and then having the Emission
+
+1284
+00:17:23,170
+So usually particle systems emit
+
+1285
+00:17:58,180
+and then Lifetime is basically
+
+1286
+00:20:06,200
+RightDustTrail is (0.5, 0, -0.75).
+
+1287
+00:20:35,200
+Tank folder for this script.
+
+1288
+00:21:02,210
+to make them do stuff.
+
+1289
+00:21:14,210
+the dust trails right now
+
+1290
+00:21:50,210
+two versions of the scripts.
+
+1291
+00:22:01,220
+versions of all the scripts
+
+1292
+00:22:11,220
+It just avoids that confusion.
+
+1293
+00:22:43,220
+so bear that in mind.
+
+1294
+00:22:50,220
+are to get the input,
+
+1295
+00:23:54,230
+the two throughout the day.
+
+1296
+00:24:25,240
+'hey, this variable is cool'.
+
+1297
+00:25:02,250
+So comments, in this sense,
+
+1298
+00:25:04,250
+are these two characters, /*
+
+1299
+00:25:24,250
+and remove on line 49
+
+1300
+00:26:09,260
+a line and get started.
+
+1301
+00:26:34,260
+that you see this m_
+
+1302
+00:26:36,260
+on all of the variables.
+
+1303
+00:26:47,260
+Other variables that we create
+
+1304
+00:28:22,280
+and then we have PlayerNumber.
+
+1305
+00:28:30,280
+or m_ whatever it is.
+
+1306
+00:28:49,280
+Well our tank manager needs
+
+1307
+00:29:08,290
+player1 have won this round'
+
+1308
+00:30:08,300
+use a function called Random.Range
+
+1309
+00:31:12,310
+for example spacebar for firing1.
+
+1310
+00:31:54,310
+plus then the player numbers
+
+1311
+00:32:21,320
+Then we've got two floats
+
+1312
+00:32:32,320
+because it's a number variable.
+
+1313
+00:32:35,320
+Finally we've got the OriginalPitch.
+
+1314
+00:32:39,320
+current pitch of the tank
+
+1315
+00:32:43,320
+vary around the current pitch
+
+1316
+00:33:53,330
+sorry, I should mention beforehand,
+
+1317
+00:33:56,330
+is we're turning them off.
+
+1318
+00:34:36,340
+hitting them, moving them around.
+
+1319
+00:35:01,350
+Kinematic mode being on just
+
+1320
+00:35:13,350
+you'd make a kinematic hammer
+
+1321
+00:35:26,350
+Our OnEnable/OnDisable is basically taking
+
+1322
+00:35:36,350
+disabled we put that kinematic
+
+1323
+00:35:50,350
+we need to commence driving.
+
+1324
+00:36:18,360
+So we've got Horizontal1 there
+
+1325
+00:36:27,360
+download the multiplayer networked version
+
+1326
+00:36:42,360
+two axis names and then
+
+1327
+00:37:02,370
+a reference to that component'.
+
+1328
+00:37:10,370
+So the tank audio source
+
+1329
+00:37:54,370
+is as people drive around.
+
+1330
+00:37:57,370
+And that's our Start function.
+
+1331
+00:38:19,380
+and then we use FixedUpdate
+
+1332
+00:38:24,380
+to actually apply that movement,
+
+1333
+00:38:44,380
+Now autocomplete isn't entirely reliable,
+
+1334
+00:40:37,400
+if the tank is moving
+
+1335
+00:40:44,400
+play the EngineIdling sound effect
+
+1336
+00:42:12,420
+Real quick note, with these
+
+1337
+00:43:55,430
+And the same for turning.
+
+1338
+00:43:58,440
+As Will was saying there,
+
+1339
+00:44:13,440
+that the tank is moving.
+
+1340
+00:44:49,440
+if the tank isn't moving.
+
+1341
+00:46:00,460
+Check what clip it's playing'.
+
+1342
+00:46:04,460
+EngineDriving, and that's the ==,
+
+1343
+00:47:45,470
+I remember is being 1
+
+1344
+00:47:55,470
+value between 0.8 and 1.2.
+
+1345
+00:48:50,480
+When the tank is driving
+
+1346
+00:49:12,490
+that's taking care of that.
+
+1347
+00:49:24,490
+are my EngineDriving and EngineIdling.
+
+1348
+00:50:19,500
+control-S or command-S to update
+
+1349
+00:50:27,500
+we're saying that the absolute
+
+1350
+00:51:36,510
+step with the physics engine,
+
+1351
+00:52:03,520
+So in the Move function
+
+1352
+00:52:20,520
+What is a vector James?
+
+1353
+00:53:52,530
+that you're not moving something
+
+1354
+00:53:54,530
+many times every physics step,
+
+1355
+00:54:15,540
+and then (m_Rigidbody.position + movement)
+
+1356
+00:54:55,540
+but we'll draw some comparisons
+
+1357
+00:54:57,540
+and it'll be quite easy.
+
+1358
+00:55:59,560
+in to a particular function
+
+1359
+00:56:38,560
+This is not Rocket League.
+
+1360
+00:57:19,570
+We're going to say m_Rigidbody
+
+1361
+00:57:29,570
+relative to it's current rotation,
+
+1362
+00:58:32,580
+So what does that mean?
+
+1363
+00:59:02,590
+that I've got right now.
+
+1364
+00:59:30,590
+real problems that I've got.
+
+1365
+00:59:50,590
+to the actual movement functions.
+
+1366
+01:00:01,600
+and obviously turning as well.
+
+1367
+01:00:03,600
+Now once we did that
+
+1368
+01:01:33,610
+the selection window, this thing.
+
+1369
+01:01:44,610
+the like named clip there.
+
+1370
+01:01:52,610
+longer get those errors because
+
+1371
+01:01:59,620
+So it basically was saying
+
+1372
+01:02:04,620
+do that in the inspector.'
+
+1373
+01:02:12,620
+And if I press Play.
+
+1374
+01:02:32,620
+is varying but only slightly.
+
+1375
+01:02:43,620
+it's not based on distance,
+
+1376
+01:02:48,620
+throughout the game depending on
+
+1377
+01:03:35,630
+to choose EngineIdle audio clip.
+
+1378
+01:03:48,630
+When the tank is selected,
+
+1379
+01:04:08,640
+the collider and the rigidbody.
+
+1380
+01:04:29,640
+is more emboldened than this.
+
+1381
+01:05:10,650
+Okay, so hopefully everyone has
+
+1382
+00:00:36,000
+playback different sound effects,
+
+1383
+00:01:39,010
+just like we planned.
+
+1384
+00:02:35,020
+they're going to do
+
+1385
+00:03:24,030
+Okay, so, quick recap.
+
+1386
+00:04:46,040
+Add rigidbody that way.
+
+1387
+00:05:04,050
+governed by that system,
+
+1388
+00:06:58,060
+Just a quick note,
+
+1389
+00:07:12,070
+So this entire level,
+
+1390
+00:07:32,070
+and differently sized boxes.
+
+1391
+00:07:50,070
+choose 'box', hit return,
+
+1392
+00:08:12,080
+But because our tank
+
+1393
+00:08:16,080
+actual rendered mesh parts
+
+1394
+00:09:31,090
+whenever it's driving around.
+
+1395
+00:10:49,100
+on the circle select,
+
+1396
+00:10:58,110
+appropriate for that type.
+
+1397
+00:11:09,110
+add a physics material,
+
+1398
+00:11:16,110
+an audio mixer group.
+
+1399
+00:11:50,110
+asset that you want.
+
+1400
+00:12:48,120
+play those sounds back.
+
+1401
+00:13:23,130
+audio clips to play.
+
+1402
+00:17:09,170
+starts to create particles.
+
+1403
+00:17:52,170
+is using a curve.
+
+1404
+00:18:14,180
+one for each track.
+
+1405
+00:18:33,180
+So we want LeftDustTrail
+
+1406
+00:19:53,190
+to (-0.5, 0. -0.75).
+
+1407
+00:20:26,200
+in the project panel.
+
+1408
+00:21:07,210
+that's pretty straightforward hopefully,
+
+1409
+00:21:44,210
+look back on later.
+
+1410
+00:22:20,220
+are complete and commented,
+
+1411
+00:22:54,220
+forward and backward movement
+
+1412
+00:23:14,230
+of the script component.
+
+1413
+00:27:32,270
+appearing on the inspector
+
+1414
+00:28:26,280
+to keep saying m_PlayerNumber
+
+1415
+00:30:18,300
+Then our private variables.
+
+1416
+00:30:22,300
+Okay, so whenever you
+
+1417
+00:30:30,300
+What's a string James?
+
+1418
+00:30:35,300
+or something like that.
+
+1419
+00:30:41,300
+vertical is another axis
+
+1420
+00:31:26,310
+So to find Horizontal1
+
+1421
+00:31:41,310
+change which axis name
+
+1422
+00:31:43,310
+we're using based on
+
+1423
+00:31:58,320
+horizontal2 if it's player2.
+
+1424
+00:32:54,320
+and that is called
+
+1425
+00:34:13,340
+defaults that we need.
+
+1426
+00:34:28,340
+physics objects you're either
+
+1427
+00:36:05,360
+up those axis names,
+
+1428
+00:36:53,360
+with the rigidbody component
+
+1429
+00:37:00,370
+and GetComponent to store
+
+1430
+00:39:03,390
+So MovementInputValue = Input.GetAxis
+
+1431
+00:39:12,390
+parameter is the MovementAxisName.
+
+1432
+00:39:17,390
+Parsing in that string
+
+1433
+00:39:19,390
+to get the axis.
+
+1434
+00:39:26,390
+m_TurnInputValue = Input.GetAxis (m_TurnAxisName)
+
+1435
+00:40:16,400
+playing the right audio.
+
+1436
+00:40:20,400
+make that EngineAudio function.
+
+1437
+00:42:32,420
+and what it does.
+
+1438
+00:42:41,420
+that's about the TurnInputValue.
+
+1439
+00:44:58,450
+Within the if statement
+
+1440
+00:45:31,450
+and check it's clip.
+
+1441
+00:46:34,460
+that same sound horribleness.
+
+1442
+00:46:47,460
+So that's Random.Range (
+
+1443
+00:49:55,500
+if m_MovementAudio.Clip == m_EngineIdling;
+
+1444
+00:50:25,500
+You'll notice that there's,
+
+1445
+00:51:09,510
+so every visual frame,
+
+1446
+00:53:38,530
+rather than per frame,
+
+1447
+00:54:23,540
+So what MovePosition does
+
+1448
+00:54:41,540
+move anywhere at all.
+
+1449
+00:55:55,550
+to store it internally,
+
+1450
+00:56:21,560
+So 0f, for X.
+
+1451
+00:58:49,580
+and save my script.
+
+1452
+00:59:35,590
+that would be cool.
+
+1453
+00:59:41,590
+remember we stored references
+
+1454
+01:00:26,600
+public variables with values,
+
+1455
+01:00:28,600
+so numbers for example,
+
+1456
+01:01:02,610
+So the movement audio
+
+1457
+01:02:16,620
+I can drive around
+
+1458
+01:02:50,620
+where the tanks move.
+
+1459
+01:03:47,630
+you where that is.
+
+1460
+01:03:55,630
+Select, Revert and Apply.
+
+1461
+01:04:42,640
+So I hit apply.
+
+1462
+01:04:56,640
+We've updated the prefab
+
+1463
+00:01:12,010
+level art thing.
+
+1464
+00:01:31,010
+So this tank
+
+1465
+00:01:54,010
+or Frame Selected,
+
+1466
+00:03:43,030
+Nice and simple.
+
+1467
+00:16:07,160
+something called DustTrail
+
+1468
+00:16:29,160
+The particle system
+
+1469
+00:17:21,170
+based on distance.
+
+1470
+00:17:35,170
+whenever I'm dragging
+
+1471
+00:18:48,180
+in the hierarchy.
+
+1472
+00:18:50,180
+A quick recap.
+
+1473
+00:20:14,200
+Just slightly offset.
+
+1474
+00:21:25,210
+And let go.
+
+1475
+00:22:03,220
+Yup, thanks James.
+
+1476
+00:25:27,250
+the opposite, */
+
+1477
+00:25:53,250
+5 different functions
+
+1478
+00:27:12,270
+TurnSpeed, etcetera, etcetera.
+
+1479
+00:31:45,310
+the player number.
+
+1480
+00:32:06,320
+MoveAxis is vertical.
+
+1481
+00:36:30,360
+of Tanks tomorrow,
+
+1482
+00:37:26,370
+public audio source.
+
+1483
+00:41:19,410
+Mathf.Abs (m_MovementInputValue) <
+
+1484
+00:44:27,440
+add else {}.
+
+1485
+00:46:08,460
+as something else,
+
+1486
+00:46:53,460
+m_OriginalPitch - m_PitchRange
+
+1487
+00:47:06,470
+m_OriginalPitch + m_PitchRange.
+
+1488
+00:48:27,480
+So MovementAudio.Play ()
+
+1489
+00:52:30,520
+in our case.
+
+1490
+00:52:50,520
+m_Speed and Time.deltaTime.
+
+1491
+00:53:24,530
+Which was 12?
+
+1492
+00:56:37,560
+No barrel rolls.
+
+1493
+00:57:18,570
+the Move function.
+
+1494
+00:58:56,580
+command-shift-C or control-shift-C
+
+1495
+00:58:58,590
+Window - Console.
+
+1496
+00:59:43,590
+to the inputs.
+
+1497
+01:00:56,600
+to select something.
+
+1498
+01:01:06,610
+first audio source.
+
+1499
+01:04:03,640
+to my prefab.
+
+1500
+01:04:48,640
+as the prefab.
+
+1501
+00:13:39,130
+control-S shortcut.
+
+1502
+00:18:35,180
+and RightDustTrail
+
+1503
+00:28:15,280
+called PlayerNumber.
+
+1504
+00:41:11,410
+if (Mathf.Abs
+
+1505
+00:45:45,450
+m_EngineDriving) {
+
+1506
+00:53:11,530
+transform.forward still.
+
+1507
+00:55:17,550
+so m_TurnInputValue
+
+1508
+00:55:24,550
+so m_TurnSpeed.
+
+1509
+00:57:31,570
+so m_Rigidbody.Rotation
+
+1510
+01:01:38,610
+EngineIdle clip,
+
+1511
+00:33:04,330
+GetComponent
+
+1512
+00:52:36,520
+transform.forward
+
+1513
+00:52:44,520
+m_MovementInputValue.
+
+1514
+00:54:10,540
+m_Rigidbody.MovePosition
+
